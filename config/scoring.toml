@@ -1,0 +1,23 @@
+# Our own assumptions, not official iRAP values. To calibrate on 1-2 km coded by hand.
+[penalties]
+obstacle_proche_sans_glissiere = 25
+bonus_fosse_ou_ouvrage = 5
+glissiere_extremite_dangereuse = 20
+separation = { aucune = 20, marquage = 10 }
+accotement = { absent = 12, non_revetu = 8 }
+marquage = { absent = 12, efface = 6 }
+intersection = { x = 12, t = 8, giratoire = 3 }
+courbe = 8
+
+[speed]  # factor applied to the total penalty, speed = max(limite, v85)
+low_max = 50
+low_factor = 1.0
+mid_max = 70
+mid_factor = 1.2
+high_factor = 1.5
+
+[stars]  # minimum score for each rating, below "2" means 1 star
+"5" = 85
+"4" = 70
+"3" = 55
+"2" = 40
