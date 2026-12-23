@@ -21,3 +21,7 @@ high_factor = 1.5
 "4" = 70
 "3" = 55
 "2" = 40
+
+[cap]  # no separation at high speed limits the rating
+speed_above = 70
+max_stars = 2
