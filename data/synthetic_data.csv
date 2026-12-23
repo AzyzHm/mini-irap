@@ -1,0 +1,420 @@
+segment_id,route,pk_debut,lat1,lon1,lat2,lon2,obstacle_distance,obstacle_type,glissiere,accotement,separation,marquage,intersection,courbe,milieu,trottoir,passage_pieton,pietons,limite,v85
+1,20 Mars 1956 (1),0,35.833936,10.616307,35.833742,10.617390,5m_ou_plus,poteau,absente,inconnu,aucune,efface,aucune,non,urbain,present,non,oui,50,
+2,20 Mars 1956 (1),100,35.833742,10.617390,35.833579,10.618480,aucun,aucun,absente,non_revetu,marquage,absent,aucune,non,urbain,present,oui,non,50,58
+3,20 Mars 1956 (1),200,35.833579,10.618480,35.833344,10.619550,moins_5m,poteau,absente,non_revetu,tpc_ou_barriere,efface,aucune,non,urbain,encombre,non,non,50,48
+4,20 Mars 1956 (1),300,35.833344,10.619550,35.832969,10.620558,aucun,aucun,absente,non_revetu,marquage,efface,aucune,non,urbain,present,oui,oui,50,47
+5,20 Mars 1956 (1),400,35.832969,10.620558,35.832615,10.621577,5m_ou_plus,arbre,absente,non_revetu,marquage,visible,giratoire,non,urbain,present,non,non,50,40
+6,20 Mars 1956 (2),0,35.832317,10.622569,35.832685,10.621557,5m_ou_plus,poteau,correcte,non_revetu,aucune,visible,aucune,non,urbain,present,oui,non,50,45
+7,20 Mars 1956 (2),100,35.832685,10.621557,35.833039,10.620537,5m_ou_plus,fosse,absente,revetu,marquage,visible,t,non,urbain,absent,non,oui,50,57
+8,20 Mars 1956 (2),200,35.833039,10.620537,35.833416,10.619531,moins_5m,arbre,absente,absent,tpc_ou_barriere,efface,inconnu,non,urbain,absent,non,inconnu,50,41
+9,20 Mars 1956 (2),300,35.833416,10.619531,35.833641,10.618458,moins_5m,autre,correcte,revetu,marquage,efface,aucune,non,urbain,present,non,oui,50,60
+10,20 Mars 1956 (2),400,35.833641,10.618458,35.833797,10.617366,moins_5m,arbre,absente,absent,marquage,visible,aucune,non,urbain,encombre,non,oui,50,45
+11,Avenue Abou Hamed El Ghazali (1),0,35.822394,10.629886,35.821958,10.628918,moins_5m,arbre,correcte,absent,marquage,visible,aucune,non,urbain,absent,non,oui,50,
+12,Avenue Abou Hamed El Ghazali (1),100,35.821958,10.628918,35.821428,10.628029,moins_5m,poteau,absente,absent,marquage,visible,aucune,non,urbain,absent,oui,oui,50,48
+13,Avenue Abou Hamed El Ghazali (1),200,35.821428,10.628029,35.820941,10.627098,moins_5m,fosse,absente,non_revetu,marquage,visible,aucune,non,urbain,absent,oui,oui,50,
+14,Avenue Abou Hamed El Ghazali (2),0,35.822405,10.629923,35.823206,10.630031,aucun,aucun,absente,non_revetu,tpc_ou_barriere,efface,aucune,oui,urbain,absent,non,non,50,48
+15,Avenue Habib Bourguiba,0,35.828947,10.640650,35.829830,10.640488,5m_ou_plus,poteau,extremite_dangereuse,revetu,marquage,efface,aucune,non,urbain,encombre,oui,non,50,57
+16,Avenue Habib Bourguiba,100,35.829830,10.640488,35.830726,10.640396,moins_5m,poteau,absente,absent,aucune,efface,aucune,non,urbain,present,non,oui,50,40
+17,Avenue Habib Bourguiba,200,35.830726,10.640396,35.831623,10.640313,moins_5m,autre,absente,non_revetu,marquage,efface,aucune,non,urbain,present,non,oui,50,48
+18,Avenue Habib Bourguiba,300,35.831623,10.640313,35.832519,10.640227,aucun,aucun,extremite_dangereuse,revetu,marquage,visible,x,non,urbain,encombre,non,oui,50,52
+19,Avenue Habib Bourguiba,400,35.832519,10.640227,35.833416,10.640143,aucun,aucun,absente,revetu,marquage,visible,aucune,non,urbain,encombre,non,non,50,50
+20,Avenue Habib Thameur,0,35.827317,10.641026,35.826422,10.640924,inconnu,inconnu,absente,non_revetu,tpc_ou_barriere,efface,t,non,urbain,encombre,non,oui,50,45
+21,Avenue Habib Thameur,100,35.826422,10.640924,35.825525,10.640856,5m_ou_plus,poteau,absente,non_revetu,marquage,absent,aucune,non,urbain,encombre,non,oui,50,44
+22,Avenue Habib Thameur,200,35.825525,10.640856,35.824627,10.640785,5m_ou_plus,poteau,absente,non_revetu,marquage,visible,aucune,non,urbain,absent,non,oui,50,56
+23,Avenue Habib Thameur,300,35.824627,10.640785,35.823730,10.640717,moins_5m,autre,absente,revetu,aucune,visible,aucune,non,urbain,absent,non,non,50,44
+24,Avenue Hédi Chaker,0,35.833484,10.640135,35.834237,10.639669,5m_ou_plus,poteau,absente,non_revetu,inconnu,visible,aucune,oui,urbain,absent,non,non,50,57
+25,Avenue Hédi Chaker,100,35.834237,10.639669,35.834863,10.638873,5m_ou_plus,ouvrage,absente,revetu,marquage,visible,aucune,non,urbain,absent,non,non,50,
+26,Avenue Hédi Chaker,200,35.834863,10.638873,35.835485,10.638072,moins_5m,poteau,absente,non_revetu,aucune,visible,t,non,urbain,encombre,non,oui,50,59
+27,Avenue Hédi Chaker,300,35.835485,10.638072,35.836114,10.637279,moins_5m,poteau,absente,non_revetu,marquage,inconnu,aucune,non,urbain,present,non,non,50,42
+28,Avenue Hédi Chaker,400,35.836114,10.637279,35.836741,10.636484,5m_ou_plus,ouvrage,absente,non_revetu,marquage,inconnu,aucune,non,urbain,absent,non,oui,50,54
+29,Avenue Hédi Chaker,500,35.836741,10.636484,35.837368,10.635689,5m_ou_plus,arbre,absente,absent,marquage,efface,aucune,non,urbain,encombre,non,non,50,
+30,Avenue Hédi Chaker,600,35.837368,10.635689,35.837999,10.634898,aucun,aucun,absente,revetu,aucune,visible,aucune,non,urbain,absent,non,oui,50,
+31,Avenue Hédi Chaker,700,35.837999,10.634898,35.838629,10.634106,moins_5m,arbre,absente,non_revetu,marquage,visible,aucune,non,urbain,absent,non,non,50,58
+32,Avenue Hédi Chaker,800,35.838629,10.634106,35.839255,10.633310,aucun,aucun,absente,revetu,marquage,visible,aucune,non,urbain,present,oui,oui,50,54
+33,Avenue Hédi Chaker,900,35.839255,10.633310,35.839886,10.632519,moins_5m,autre,absente,absent,marquage,visible,aucune,non,urbain,encombre,non,oui,50,54
+34,Avenue Hédi Chaker,1000,35.839886,10.632519,35.840412,10.631637,moins_5m,arbre,absente,non_revetu,marquage,absent,aucune,oui,urbain,absent,non,oui,50,54
+35,Avenue Hédi Chaker,1100,35.840412,10.631637,35.840375,10.630533,moins_5m,poteau,absente,non_revetu,marquage,efface,aucune,non,urbain,present,non,oui,50,52
+36,Avenue Hédi Chaker,1200,35.840375,10.630533,35.840300,10.629428,aucun,aucun,absente,non_revetu,marquage,visible,aucune,non,urbain,encombre,non,oui,50,60
+37,Avenue Hédi Nouira,0,35.808776,10.651473,35.809665,10.651384,moins_5m,poteau,extremite_dangereuse,non_revetu,aucune,absent,aucune,oui,urbain,encombre,non,oui,50,
+38,Avenue Hédi Nouira,100,35.809665,10.651384,35.810427,10.650811,5m_ou_plus,ouvrage,correcte,revetu,aucune,visible,aucune,oui,urbain,encombre,inconnu,oui,50,45
+39,Avenue Hédi Nouira,200,35.810427,10.650811,35.811119,10.650102,moins_5m,poteau,absente,revetu,aucune,visible,t,non,urbain,encombre,oui,non,50,44
+40,Avenue Hédi Nouira,300,35.811119,10.650102,35.811822,10.649412,aucun,aucun,absente,non_revetu,marquage,absent,aucune,non,urbain,absent,non,oui,50,46
+41,Avenue Hédi Nouira,400,35.811822,10.649412,35.812503,10.648687,aucun,aucun,absente,non_revetu,aucune,visible,aucune,non,urbain,encombre,non,oui,50,43
+42,Avenue Hédi Nouira,500,35.812503,10.648687,35.813203,10.647992,5m_ou_plus,arbre,absente,non_revetu,marquage,visible,aucune,non,urbain,absent,non,non,50,
+43,Avenue Hédi Nouira,600,35.813203,10.647992,35.813899,10.647289,moins_5m,arbre,extremite_dangereuse,absent,aucune,visible,aucune,non,urbain,encombre,non,oui,50,45
+44,Avenue Ibn El Jazzar (1),0,35.830643,10.628167,35.830243,10.629158,moins_5m,arbre,absente,non_revetu,marquage,visible,aucune,non,urbain,encombre,non,non,50,54
+45,Avenue Ibn El Jazzar (1),100,35.830243,10.629158,35.829632,10.629945,aucun,aucun,absente,non_revetu,marquage,visible,aucune,oui,urbain,encombre,non,oui,50,49
+46,Avenue Ibn El Jazzar (3),0,35.830804,10.628137,35.831048,10.627069,5m_ou_plus,poteau,correcte,revetu,marquage,visible,aucune,non,urbain,absent,non,oui,50,46
+47,Avenue Ibn El Jazzar (5),0,35.831097,10.626325,35.830905,10.627403,moins_5m,arbre,extremite_dangereuse,non_revetu,tpc_ou_barriere,efface,aucune,non,urbain,absent,non,non,50,57
+48,Avenue Jalloul Ben Cherifa (1),0,35.842758,10.617437,35.842138,10.616640,moins_5m,fosse,absente,inconnu,marquage,efface,aucune,non,urbain,encombre,non,non,50,49
+49,Avenue Jalloul Ben Cherifa (1),100,35.842138,10.616640,35.841381,10.616059,5m_ou_plus,poteau,absente,revetu,tpc_ou_barriere,visible,aucune,oui,urbain,encombre,non,oui,50,48
+50,Avenue Jalloul Ben Cherifa (1),200,35.841381,10.616059,35.840501,10.615899,moins_5m,poteau,absente,absent,aucune,visible,aucune,oui,urbain,encombre,non,inconnu,50,47
+51,Avenue Jalloul Ben Cherifa (1),300,35.840501,10.615899,35.839603,10.615959,aucun,aucun,absente,revetu,aucune,visible,aucune,non,urbain,absent,non,non,50,
+52,Avenue Jalloul Ben Cherifa (1),400,35.839603,10.615959,35.838704,10.615959,moins_5m,fosse,absente,revetu,marquage,visible,aucune,non,urbain,present,oui,oui,50,40
+53,Avenue Jalloul Ben Cherifa (1),500,35.838704,10.615959,35.837805,10.615923,moins_5m,arbre,absente,non_revetu,marquage,absent,aucune,non,urbain,present,non,oui,50,60
+54,Avenue Jalloul Ben Cherifa (1),600,35.837805,10.615923,35.836953,10.615620,5m_ou_plus,fosse,absente,revetu,marquage,visible,aucune,oui,urbain,encombre,non,oui,50,44
+55,Avenue Jalloul Ben Cherifa (1),700,35.836953,10.615620,35.836261,10.614926,5m_ou_plus,arbre,absente,non_revetu,marquage,visible,aucune,oui,urbain,absent,non,non,50,48
+56,Avenue Jalloul Ben Cherifa (1),800,35.836261,10.614926,35.835771,10.613996,5m_ou_plus,ouvrage,correcte,absent,aucune,efface,inconnu,non,urbain,present,non,non,50,
+57,Avenue Khezama (1),0,35.842843,10.617502,35.843460,10.618286,5m_ou_plus,poteau,absente,revetu,marquage,visible,aucune,oui,urbain,absent,non,oui,50,56
+58,Avenue Khezama (1),100,35.843460,10.618286,35.844209,10.618896,moins_5m,arbre,absente,non_revetu,marquage,efface,inconnu,non,urbain,encombre,non,oui,50,56
+59,Avenue Khezama (1),200,35.844209,10.618896,35.845066,10.619199,5m_ou_plus,arbre,absente,non_revetu,aucune,visible,aucune,oui,urbain,present,non,oui,50,53
+60,Avenue Khezama (1),300,35.845066,10.619199,35.845960,10.619103,aucun,aucun,absente,non_revetu,marquage,visible,aucune,non,urbain,encombre,non,oui,50,
+61,Avenue Mohamed Ali,0,35.827641,10.641171,35.826840,10.640685,moins_5m,arbre,absente,non_revetu,marquage,efface,aucune,non,urbain,absent,non,oui,50,48
+62,Avenue Mohamed Ali,100,35.826840,10.640685,35.825989,10.640331,5m_ou_plus,poteau,absente,non_revetu,marquage,visible,aucune,non,urbain,encombre,non,oui,50,56
+63,Avenue Mohamed Ali,200,35.825989,10.640331,35.825098,10.640251,moins_5m,poteau,absente,absent,marquage,efface,aucune,oui,urbain,present,non,oui,50,42
+64,Avenue Mohamed Ali,300,35.825098,10.640251,35.824205,10.640381,moins_5m,arbre,absente,revetu,aucune,absent,aucune,non,urbain,present,oui,non,50,44
+65,Avenue Mohamed Ali,400,35.824205,10.640381,35.823311,10.640394,5m_ou_plus,ouvrage,absente,non_revetu,marquage,efface,aucune,non,urbain,encombre,non,oui,50,56
+66,Avenue Mohamed Ali,500,35.823311,10.640394,35.822448,10.640080,moins_5m,poteau,absente,revetu,marquage,visible,aucune,non,urbain,absent,non,oui,50,55
+67,Avenue Mohamed Karoui (1),0,35.831270,10.626373,35.832140,10.626590,aucun,aucun,absente,non_revetu,marquage,visible,aucune,oui,urbain,absent,non,oui,50,43
+68,Avenue Mohamed Karoui (1),100,35.832140,10.626590,35.833000,10.626915,inconnu,inconnu,absente,absent,marquage,visible,t,non,urbain,inconnu,non,oui,50,44
+69,Avenue Mohamed Karoui (1),200,35.833000,10.626915,35.833863,10.627224,moins_5m,poteau,correcte,non_revetu,marquage,efface,aucune,non,urbain,present,oui,oui,50,54
+70,Avenue Mohamed Karoui (4),0,35.828078,10.625066,35.828940,10.625359,moins_5m,ouvrage,absente,non_revetu,marquage,visible,aucune,non,urbain,present,oui,oui,50,
+71,Avenue Mohamed Karoui (4),100,35.828940,10.625359,35.829797,10.625696,aucun,aucun,absente,non_revetu,marquage,efface,aucune,non,urbain,present,non,non,50,55
+72,Avenue Mohamed Karoui (4),200,35.829797,10.625696,35.830656,10.626024,5m_ou_plus,ouvrage,absente,non_revetu,marquage,visible,aucune,non,urbain,present,oui,non,50,43
+73,Avenue Mohamed Karoui (7),0,35.824840,10.624694,35.824914,10.624526,5m_ou_plus,arbre,absente,non_revetu,tpc_ou_barriere,visible,aucune,oui,urbain,encombre,non,non,50,54
+74,Avenue Mohamed Karoui (8),0,35.825321,10.624610,35.826219,10.624659,5m_ou_plus,arbre,absente,non_revetu,marquage,efface,aucune,non,urbain,absent,non,non,50,41
+75,Avenue Mohamed Karoui (8),100,35.826219,10.624659,35.827116,10.624726,moins_5m,poteau,absente,non_revetu,tpc_ou_barriere,visible,aucune,non,urbain,inconnu,non,oui,50,43
+76,Avenue Mohamed Karoui (8),200,35.827116,10.624726,35.827994,10.624950,moins_5m,poteau,absente,absent,marquage,absent,aucune,non,urbain,present,non,oui,50,45
+77,Avenue Mohamed Maarouf (1),0,35.828931,10.640410,35.828986,10.639312,5m_ou_plus,autre,absente,non_revetu,marquage,visible,aucune,non,urbain,present,non,oui,50,53
+78,Avenue Mohamed Maarouf (1),100,35.828986,10.639312,35.829063,10.638207,aucun,aucun,absente,absent,marquage,visible,aucune,non,urbain,encombre,non,non,50,47
+79,Avenue Mohamed Maarouf (1),200,35.829063,10.638207,35.829133,10.637101,moins_5m,autre,correcte,absent,marquage,efface,aucune,non,urbain,present,non,oui,50,40
+80,Avenue Mohamed Maarouf (1),300,35.829133,10.637101,35.829218,10.635997,moins_5m,autre,absente,revetu,marquage,visible,aucune,non,urbain,present,non,oui,50,50
+81,Avenue Mohamed Maarouf (2),0,35.829367,10.632948,35.829283,10.634053,5m_ou_plus,poteau,absente,non_revetu,aucune,absent,aucune,non,urbain,encombre,non,oui,50,
+82,Avenue Mohamed Maarouf (2),100,35.829283,10.634053,35.829196,10.635157,moins_5m,arbre,absente,non_revetu,marquage,visible,aucune,non,urbain,encombre,oui,non,50,43
+83,Avenue Mohamed Maarouf (3),0,35.829145,10.635695,35.829081,10.636800,moins_5m,ouvrage,absente,non_revetu,marquage,visible,aucune,non,urbain,present,non,oui,50,51
+84,Avenue Mohamed Maarouf (3),100,35.829081,10.636800,35.829015,10.637906,5m_ou_plus,poteau,absente,non_revetu,marquage,visible,aucune,non,urbain,encombre,non,non,50,58
+85,Avenue Mohamed Maarouf (3),200,35.829015,10.637906,35.828940,10.639011,moins_5m,ouvrage,absente,non_revetu,tpc_ou_barriere,visible,aucune,non,urbain,absent,non,oui,50,52
+86,Avenue Mohamed Maarouf (3),300,35.828940,10.639011,35.828838,10.640111,moins_5m,arbre,absente,absent,marquage,visible,aucune,non,urbain,present,non,oui,50,50
+87,Avenue Mohamed Maarouf (4),0,35.829248,10.635605,35.829324,10.634500,aucun,aucun,absente,non_revetu,marquage,efface,aucune,non,urbain,encombre,non,oui,50,55
+88,Avenue Mohamed Maarouf (4),100,35.829324,10.634500,35.829398,10.633394,moins_5m,autre,absente,revetu,marquage,efface,aucune,non,urbain,absent,non,non,50,57
+89,Avenue Mohamed V (1),0,35.815008,10.640094,35.815364,10.641096,5m_ou_plus,poteau,absente,non_revetu,inconnu,efface,aucune,non,urbain,encombre,oui,oui,50,46
+90,Avenue Mohamed V (1),100,35.815364,10.641096,35.816037,10.641796,5m_ou_plus,poteau,absente,revetu,aucune,efface,aucune,oui,urbain,absent,non,oui,50,49
+91,Avenue Mohamed V (1),200,35.816037,10.641796,35.816809,10.642365,aucun,aucun,absente,non_revetu,marquage,absent,aucune,non,urbain,absent,non,oui,50,49
+92,Avenue Mohamed V (1),300,35.816809,10.642365,35.817450,10.643088,5m_ou_plus,fosse,absente,absent,aucune,efface,aucune,oui,urbain,present,non,oui,50,
+93,Avenue Mohamed V (1),400,35.817450,10.643088,35.818161,10.643584,5m_ou_plus,arbre,absente,revetu,marquage,visible,aucune,oui,urbain,absent,non,oui,50,57
+94,Avenue Mohamed V (1),500,35.818161,10.643584,35.818981,10.643131,aucun,aucun,absente,absent,aucune,efface,aucune,non,urbain,encombre,non,oui,50,54
+95,Avenue Mohamed V (1),600,35.818981,10.643131,35.819791,10.642648,moins_5m,poteau,absente,revetu,marquage,efface,aucune,non,urbain,encombre,non,oui,50,
+96,Avenue Mohamed V (1),700,35.819791,10.642648,35.820599,10.642160,aucun,aucun,extremite_dangereuse,revetu,tpc_ou_barriere,visible,aucune,non,urbain,absent,non,non,50,60
+97,Avenue Mohamed V (1),800,35.820599,10.642160,35.821409,10.641679,aucun,aucun,absente,absent,marquage,visible,x,non,urbain,absent,non,non,50,41
+98,Avenue Mohamed V (1),900,35.821409,10.641679,35.822254,10.641341,aucun,aucun,absente,non_revetu,aucune,visible,aucune,oui,urbain,present,oui,oui,50,58
+99,Avenue Mohamed V (1),1000,35.822254,10.641341,35.823153,10.641381,moins_5m,arbre,absente,non_revetu,marquage,visible,aucune,non,urbain,present,non,oui,50,50
+100,Avenue Mohamed V (1),1100,35.823153,10.641381,35.824051,10.641446,5m_ou_plus,arbre,absente,revetu,marquage,visible,aucune,non,urbain,absent,oui,oui,50,57
+101,Avenue Mohamed V (1),1200,35.824051,10.641446,35.824948,10.641523,5m_ou_plus,poteau,absente,non_revetu,marquage,inconnu,aucune,non,urbain,absent,non,oui,50,47
+102,Avenue Mohamed V (1),1300,35.824948,10.641523,35.825846,10.641586,5m_ou_plus,fosse,absente,revetu,marquage,visible,aucune,non,urbain,encombre,non,oui,50,44
+103,Avenue Mohamed V (1),1400,35.825846,10.641586,35.826743,10.641654,moins_5m,arbre,absente,non_revetu,marquage,visible,aucune,non,urbain,encombre,non,oui,50,
+104,Avenue Mohamed V (1),1500,35.826743,10.641654,35.827620,10.641446,inconnu,inconnu,correcte,absent,tpc_ou_barriere,visible,aucune,non,urbain,present,non,oui,50,55
+105,Avenue Taïeb El Ghachem,0,35.814422,10.646819,35.815165,10.646195,5m_ou_plus,poteau,absente,non_revetu,marquage,efface,aucune,non,urbain,present,non,non,50,42
+106,Avenue Taïeb El Ghachem,100,35.815165,10.646195,35.815903,10.645561,moins_5m,arbre,absente,absent,marquage,inconnu,aucune,non,urbain,encombre,non,non,50,43
+107,Avenue Taïeb El Ghachem,200,35.815903,10.645561,35.816632,10.644912,aucun,aucun,extremite_dangereuse,revetu,tpc_ou_barriere,efface,inconnu,non,urbain,present,non,non,50,42
+108,Avenue Taïeb El Ghachem,300,35.816632,10.644912,35.817358,10.644257,moins_5m,arbre,absente,absent,marquage,visible,aucune,non,urbain,absent,non,non,50,50
+109,Avenue Taïeb El Ghachem,400,35.817358,10.644257,35.818092,10.643622,moins_5m,poteau,extremite_dangereuse,non_revetu,marquage,absent,aucune,non,urbain,encombre,non,oui,50,
+110,Avenue Taïeb Mhiri (1),0,35.839847,10.622534,35.840017,10.623605,moins_5m,poteau,absente,revetu,marquage,visible,aucune,oui,urbain,encombre,non,oui,50,47
+111,Avenue Taïeb Mhiri (1),100,35.840017,10.623605,35.840007,10.624714,5m_ou_plus,poteau,absente,revetu,marquage,visible,aucune,non,urbain,encombre,non,oui,50,59
+112,Avenue Taïeb Mhiri (1),200,35.840007,10.624714,35.840023,10.625823,moins_5m,ouvrage,absente,non_revetu,aucune,efface,aucune,non,urbain,encombre,non,non,50,52
+113,Avenue Taïeb Mhiri (1),300,35.840023,10.625823,35.840091,10.626929,moins_5m,autre,absente,absent,marquage,efface,aucune,non,urbain,absent,non,oui,50,
+114,Avenue Taïeb Mhiri (1),400,35.840091,10.626929,35.840184,10.628033,moins_5m,poteau,absente,non_revetu,marquage,visible,t,non,urbain,absent,non,oui,50,58
+115,Avenue Taïeb Mhiri (2),0,35.839855,10.629669,35.839406,10.630609,aucun,aucun,absente,non_revetu,aucune,absent,aucune,oui,urbain,present,non,oui,50,
+116,Avenue Taïeb Mhiri (2),100,35.839406,10.630609,35.839021,10.631611,moins_5m,arbre,extremite_dangereuse,revetu,tpc_ou_barriere,visible,aucune,non,urbain,encombre,non,oui,50,45
+117,Avenue Taïeb Mhiri (2),200,35.839021,10.631611,35.838489,10.632503,aucun,aucun,absente,non_revetu,marquage,visible,aucune,non,urbain,encombre,inconnu,non,50,42
+118,Boulevard El Kaouther (1),0,35.807417,10.628936,35.806547,10.628733,5m_ou_plus,fosse,absente,non_revetu,marquage,visible,aucune,oui,urbain,encombre,non,oui,50,44
+119,Boulevard El Kaouther (1),100,35.806547,10.628733,35.805650,10.628726,moins_5m,poteau,absente,non_revetu,marquage,visible,aucune,non,urbain,encombre,non,oui,50,40
+120,Boulevard El Kaouther (1),200,35.805650,10.628726,35.804754,10.628820,moins_5m,poteau,absente,non_revetu,marquage,visible,aucune,non,urbain,absent,non,oui,50,56
+121,Boulevard El Kaouther (3),0,35.809405,10.629210,35.808516,10.629039,moins_5m,poteau,absente,absent,marquage,efface,aucune,non,urbain,absent,non,non,50,47
+122,Boulevard El Kaouther (3),100,35.808516,10.629039,35.807628,10.628915,moins_5m,fosse,absente,absent,marquage,visible,aucune,non,urbain,absent,non,non,50,43
+123,Boulevard Hassen Ayachi,0,35.830201,10.639503,35.829537,10.640251,moins_5m,fosse,absente,revetu,marquage,efface,aucune,non,urbain,present,oui,oui,50,52
+124,Boulevard Tahar Sfar (3),0,35.828861,10.630658,35.828196,10.631400,5m_ou_plus,poteau,extremite_dangereuse,non_revetu,tpc_ou_barriere,visible,aucune,non,urbain,absent,non,non,50,50
+125,Boulevard Tahar Sfar (3),100,35.828196,10.631400,35.827563,10.632187,5m_ou_plus,poteau,correcte,non_revetu,aucune,efface,aucune,non,urbain,encombre,non,oui,50,48
+126,Boulevard Tahar Sfar (3),200,35.827563,10.632187,35.826931,10.632967,moins_5m,poteau,absente,non_revetu,marquage,visible,aucune,non,urbain,absent,inconnu,oui,50,
+127,Boulevard Tahar Sfar (4),0,35.825908,10.634293,35.825821,10.633992,aucun,aucun,absente,non_revetu,marquage,visible,aucune,oui,urbain,present,non,oui,50,46
+128,Boulevard de la Corniche,0,35.838112,10.633097,35.837546,10.633958,5m_ou_plus,poteau,absente,non_revetu,aucune,visible,aucune,non,urbain,absent,non,oui,50,49
+129,Boulevard de la Corniche,100,35.837546,10.633958,35.836896,10.634725,moins_5m,arbre,absente,non_revetu,inconnu,efface,aucune,non,urbain,present,non,oui,50,45
+130,Boulevard de la Corniche,200,35.836896,10.634725,35.836216,10.635450,5m_ou_plus,autre,absente,revetu,marquage,visible,aucune,non,urbain,present,non,oui,50,46
+131,Boulevard de la Corniche,300,35.836216,10.635450,35.835571,10.636223,aucun,aucun,absente,non_revetu,marquage,efface,aucune,non,urbain,encombre,non,oui,50,
+132,Boulevard de la Corniche,400,35.835571,10.636223,35.835001,10.637078,moins_5m,poteau,absente,non_revetu,marquage,visible,aucune,non,urbain,present,non,non,50,55
+133,Boulevard de la Corniche,500,35.835001,10.637078,35.834512,10.638008,moins_5m,poteau,absente,non_revetu,marquage,visible,aucune,non,urbain,encombre,non,oui,50,60
+134,Boulevard de la Corniche,600,35.834512,10.638008,35.834068,10.638972,moins_5m,poteau,absente,non_revetu,marquage,visible,aucune,non,urbain,encombre,non,oui,50,
+135,Boulevard du 14 Janvier 2011 (1),0,35.844193,10.622907,35.843684,10.623821,moins_5m,arbre,absente,inconnu,marquage,visible,aucune,non,urbain,absent,oui,non,50,
+136,Boulevard du 14 Janvier 2011 (1),100,35.843684,10.623821,35.843148,10.624705,5m_ou_plus,ouvrage,absente,revetu,marquage,visible,aucune,non,urbain,present,non,non,50,
+137,Boulevard du 14 Janvier 2011 (1),200,35.843148,10.624705,35.843459,10.624400,aucun,aucun,absente,non_revetu,marquage,absent,aucune,oui,urbain,present,non,non,50,
+138,Boulevard du 14 Janvier 2011 (1),300,35.843459,10.624400,35.843968,10.623485,moins_5m,arbre,absente,absent,marquage,visible,aucune,non,urbain,present,oui,non,50,48
+139,Boulevard du 14 Janvier 2011 (2),0,35.844347,10.622793,35.844856,10.621880,aucun,aucun,absente,absent,aucune,visible,aucune,non,urbain,present,oui,non,50,42
+140,Boulevard du 14 Janvier 2011 (2),100,35.844856,10.621880,35.845444,10.621040,moins_5m,poteau,extremite_dangereuse,non_revetu,marquage,inconnu,aucune,non,urbain,encombre,oui,oui,50,44
+141,Boulevard du 14 Janvier 2011 (2),200,35.845444,10.621040,35.846047,10.620217,moins_5m,arbre,absente,revetu,marquage,visible,aucune,non,urbain,present,oui,oui,50,58
+142,Boulevard du 14 Janvier 2011 (2),300,35.846047,10.620217,35.846636,10.619379,5m_ou_plus,poteau,absente,non_revetu,marquage,efface,aucune,non,urbain,present,non,oui,50,47
+143,Boulevard du 14 Janvier 2011 (3),0,35.846428,10.619185,35.845986,10.620135,5m_ou_plus,autre,absente,absent,tpc_ou_barriere,visible,aucune,oui,urbain,encombre,non,oui,50,45
+144,Boulevard du 14 Janvier 2011 (3),100,35.845986,10.620135,35.845387,10.620962,moins_5m,poteau,absente,revetu,inconnu,visible,t,non,urbain,present,oui,non,50,51
+145,Boulevard du 14 Janvier 2011 (3),200,35.845387,10.620962,35.844796,10.621799,5m_ou_plus,arbre,absente,non_revetu,marquage,absent,aucune,non,urbain,encombre,non,oui,50,49
+146,Boulevard du 14 Janvier 2011 (3),300,35.844796,10.621799,35.844294,10.622719,moins_5m,fosse,extremite_dangereuse,absent,marquage,absent,x,non,urbain,present,non,non,50,42
+147,Boulevard du 14 Janvier 2011 (4),0,35.846757,10.619167,35.847378,10.618366,aucun,aucun,absente,non_revetu,marquage,visible,aucune,non,urbain,encombre,non,non,50,58
+148,Boulevard du 14 Janvier 2011 (4),100,35.847378,10.618366,35.848151,10.617802,5m_ou_plus,arbre,absente,revetu,aucune,visible,aucune,non,urbain,absent,oui,oui,50,45
+149,Boulevard du 14 Janvier 2011 (4),200,35.848151,10.617802,35.848934,10.617257,5m_ou_plus,arbre,absente,non_revetu,tpc_ou_barriere,visible,aucune,non,urbain,inconnu,non,non,50,55
+150,Boulevard du 14 Janvier 2011 (4),300,35.848934,10.617257,35.849720,10.616718,moins_5m,poteau,absente,revetu,marquage,efface,aucune,non,urbain,encombre,non,non,50,41
+151,Boulevard du 14 Janvier 2011 (4),400,35.849720,10.616718,35.850551,10.616308,moins_5m,arbre,absente,non_revetu,aucune,visible,aucune,oui,urbain,present,oui,oui,50,
+152,Boulevard du 14 Janvier 2011 (5),0,35.851241,10.616113,35.850352,10.616266,5m_ou_plus,arbre,absente,absent,marquage,absent,aucune,non,urbain,absent,oui,oui,50,42
+153,Boulevard du 14 Janvier 2011 (5),100,35.850352,10.616266,35.849537,10.616728,moins_5m,arbre,absente,absent,marquage,absent,aucune,non,urbain,absent,non,non,50,51
+154,Boulevard du 14 Janvier 2011 (5),200,35.849537,10.616728,35.848752,10.617269,aucun,aucun,absente,non_revetu,marquage,visible,aucune,non,urbain,encombre,non,non,50,49
+155,Boulevard du 14 Janvier 2011 (5),300,35.848752,10.617269,35.847970,10.617817,moins_5m,arbre,absente,revetu,aucune,visible,x,non,urbain,encombre,non,oui,50,45
+156,Boulevard du 14 Janvier 2011 (5),400,35.847970,10.617817,35.847185,10.618359,moins_5m,fosse,absente,non_revetu,marquage,visible,aucune,non,urbain,absent,non,oui,50,55
+157,Boulevard du 14 Janvier 2011 (6),0,35.840311,10.629299,35.840924,10.628491,5m_ou_plus,poteau,correcte,non_revetu,marquage,visible,aucune,non,urbain,absent,non,oui,50,
+158,Boulevard du 14 Janvier 2011 (6),100,35.840924,10.628491,35.841579,10.627732,5m_ou_plus,fosse,absente,absent,marquage,efface,aucune,non,urbain,present,non,oui,50,43
+159,Boulevard du 14 Janvier 2011 (6),200,35.841579,10.627732,35.842226,10.626961,moins_5m,autre,extremite_dangereuse,absent,marquage,visible,aucune,non,urbain,encombre,non,oui,50,
+160,Boulevard du 14 Janvier 2011 (6),300,35.842226,10.626961,35.842864,10.626180,aucun,aucun,correcte,non_revetu,marquage,visible,aucune,non,urbain,encombre,non,non,50,51
+161,Boulevard du 14 Janvier 2011 (6),400,35.842864,10.626180,35.843129,10.625145,5m_ou_plus,ouvrage,correcte,absent,marquage,visible,aucune,oui,urbain,present,non,non,50,49
+162,Cf Khezama,0,35.846395,10.619063,35.846585,10.618817,moins_5m,poteau,absente,non_revetu,marquage,efface,aucune,oui,urbain,present,oui,non,50,
+163,RL 819 طم (1),0,35.825332,10.610008,35.825303,10.608901,aucun,aucun,absente,revetu,marquage,absent,aucune,non,urbain,present,non,oui,50,40
+164,RL 819 طم (1),100,35.825303,10.608901,35.825285,10.607792,moins_5m,poteau,absente,revetu,marquage,efface,aucune,non,urbain,encombre,non,oui,50,59
+165,RL 819 طم (1),200,35.825285,10.607792,35.825268,10.606683,inconnu,inconnu,absente,revetu,tpc_ou_barriere,inconnu,aucune,non,urbain,present,non,non,50,60
+166,RL 819 طم (1),300,35.825268,10.606683,35.825252,10.605574,moins_5m,arbre,absente,absent,marquage,efface,aucune,non,urbain,encombre,non,oui,50,44
+167,RL 819 طم (1),400,35.825252,10.605574,35.825238,10.604465,moins_5m,ouvrage,absente,non_revetu,marquage,efface,aucune,non,urbain,encombre,non,non,50,
+168,RL 819 طم (1),500,35.825238,10.604465,35.825226,10.603356,moins_5m,poteau,absente,non_revetu,tpc_ou_barriere,efface,aucune,non,urbain,absent,non,non,50,43
+169,RL 819 طم (1),600,35.825226,10.603356,35.825179,10.602249,moins_5m,fosse,absente,absent,marquage,visible,aucune,non,urbain,encombre,non,non,50,45
+170,RL 819 طم (1),700,35.825179,10.602249,35.825067,10.601149,moins_5m,arbre,absente,inconnu,marquage,visible,aucune,non,urbain,absent,non,oui,50,41
+171,RL 819 طم (1),800,35.825067,10.601149,35.825057,10.600040,moins_5m,arbre,absente,absent,marquage,efface,aucune,non,urbain,present,non,non,50,59
+172,RL 819 طم (1),900,35.825057,10.600040,35.825168,10.598940,moins_5m,arbre,absente,absent,aucune,efface,aucune,non,urbain,encombre,non,non,50,43
+173,RL 819 طم (1),1000,35.825168,10.598940,35.825404,10.597881,aucun,aucun,absente,revetu,marquage,visible,aucune,oui,urbain,absent,non,non,50,59
+174,RL 819 طم (1),1100,35.825404,10.597881,35.825827,10.596911,5m_ou_plus,fosse,absente,non_revetu,marquage,efface,aucune,oui,urbain,encombre,non,non,50,
+175,RL 819 طم (1),1200,35.825827,10.596911,35.825891,10.595808,moins_5m,ouvrage,absente,absent,marquage,visible,aucune,non,urbain,inconnu,non,non,50,58
+176,RL 819 طم (1),1300,35.825891,10.595808,35.825815,10.595256,moins_5m,arbre,extremite_dangereuse,revetu,marquage,efface,aucune,oui,urbain,encombre,non,non,50,
+177,RL 819 طم (1),1400,35.825815,10.595256,35.825804,10.596365,moins_5m,fosse,absente,revetu,aucune,efface,aucune,non,urbain,absent,non,oui,50,43
+178,RL 819 طم (1),1500,35.825804,10.596365,35.825569,10.597420,inconnu,inconnu,absente,absent,aucune,efface,aucune,oui,urbain,encombre,non,oui,50,
+179,RL 819 طم (1),1600,35.825569,10.597420,35.825157,10.598395,moins_5m,fosse,absente,non_revetu,marquage,visible,aucune,oui,urbain,encombre,non,oui,50,50
+180,RL 819 طم (1),1700,35.825157,10.598395,35.825018,10.599491,aucun,aucun,absente,non_revetu,marquage,efface,aucune,non,urbain,encombre,non,non,50,
+181,RL 819 طم (1),1800,35.825018,10.599491,35.824966,10.600597,aucun,aucun,absente,revetu,marquage,visible,aucune,non,urbain,present,non,oui,50,57
+182,RL 819 طم (1),1900,35.824966,10.600597,35.825044,10.601700,moins_5m,fosse,absente,revetu,marquage,visible,aucune,non,urbain,encombre,non,oui,50,40
+183,RL 819 طم (1),2000,35.825044,10.601700,35.825140,10.602802,moins_5m,poteau,absente,non_revetu,inconnu,visible,aucune,non,urbain,absent,non,non,50,60
+184,RL 819 طم (1),2100,35.825140,10.602802,35.825143,10.603911,moins_5m,arbre,extremite_dangereuse,revetu,tpc_ou_barriere,visible,aucune,non,urbain,present,non,non,50,44
+185,RL 819 طم (1),2200,35.825143,10.603911,35.825155,10.605020,moins_5m,fosse,absente,revetu,marquage,visible,inconnu,non,urbain,absent,non,oui,50,
+186,RL 819 طم (1),2300,35.825155,10.605020,35.825166,10.606129,aucun,aucun,absente,non_revetu,marquage,efface,aucune,non,urbain,present,non,oui,50,60
+187,RL 819 طم (1),2400,35.825166,10.606129,35.825193,10.607237,moins_5m,autre,absente,non_revetu,marquage,visible,aucune,non,urbain,encombre,non,oui,50,
+188,RL 819 طم (1),2500,35.825193,10.607237,35.825219,10.608346,moins_5m,fosse,correcte,absent,tpc_ou_barriere,absent,aucune,non,urbain,encombre,non,oui,50,54
+189,RL 819 طم (1),2600,35.825219,10.608346,35.825221,10.609455,moins_5m,arbre,absente,revetu,marquage,efface,t,non,urbain,present,non,non,50,43
+190,RL 819 طم (2),0,35.825317,10.610198,35.825130,10.611279,inconnu,inconnu,correcte,absent,marquage,visible,aucune,non,urbain,absent,oui,oui,50,55
+191,RL 819 طم (2),100,35.825130,10.611279,35.824970,10.612370,inconnu,inconnu,absente,absent,marquage,efface,aucune,non,urbain,encombre,oui,oui,50,44
+192,RL 819 طم (2),200,35.824970,10.612370,35.824871,10.613472,5m_ou_plus,arbre,absente,revetu,marquage,visible,aucune,non,urbain,present,non,non,50,48
+193,RL 819 طم (2),300,35.824871,10.613472,35.824839,10.614580,5m_ou_plus,arbre,absente,non_revetu,marquage,efface,inconnu,non,urbain,present,non,oui,50,48
+194,RL 819 طم (2),400,35.824839,10.614580,35.824807,10.615689,moins_5m,poteau,absente,non_revetu,inconnu,visible,aucune,non,urbain,absent,non,oui,50,41
+195,RL 819 طم (2),500,35.824807,10.615689,35.824795,10.616798,moins_5m,autre,absente,non_revetu,tpc_ou_barriere,efface,aucune,non,urbain,absent,non,non,50,56
+196,RL 819 طم (2),600,35.824795,10.616798,35.824781,10.617907,moins_5m,fosse,absente,non_revetu,marquage,visible,aucune,non,urbain,present,non,non,50,
+197,RL 819 طم (2),700,35.824781,10.617907,35.824778,10.619015,moins_5m,poteau,absente,absent,aucune,efface,aucune,non,urbain,encombre,non,oui,50,
+198,RL 819 طم (2),800,35.824778,10.619015,35.825069,10.620056,moins_5m,arbre,absente,inconnu,marquage,efface,aucune,oui,urbain,present,non,non,50,57
+199,RL 819 طم (2),900,35.825069,10.620056,35.825211,10.621118,moins_5m,poteau,absente,non_revetu,aucune,visible,aucune,oui,urbain,encombre,non,oui,50,45
+200,RL 819 طم (2),1000,35.825211,10.621118,35.825061,10.622212,moins_5m,arbre,absente,absent,marquage,efface,aucune,non,urbain,encombre,non,non,50,60
+201,RL 819 طم (2),1100,35.825061,10.622212,35.824918,10.623307,5m_ou_plus,fosse,absente,absent,aucune,efface,aucune,non,urbain,present,non,inconnu,50,
+202,RL 819 طم (2),1200,35.824918,10.623307,35.824723,10.624385,aucun,aucun,absente,non_revetu,marquage,visible,aucune,non,urbain,absent,oui,oui,50,48
+203,RL 819 طم (2),1300,35.824723,10.624385,35.824667,10.625230,moins_5m,arbre,absente,non_revetu,marquage,visible,aucune,oui,urbain,present,non,non,50,55
+204,RL 819 طم (2),1400,35.824667,10.625230,35.824551,10.626327,moins_5m,poteau,absente,absent,marquage,visible,aucune,non,urbain,absent,non,oui,50,48
+205,RL 819 طم (2),1500,35.824551,10.626327,35.824561,10.627434,moins_5m,fosse,extremite_dangereuse,revetu,aucune,visible,aucune,non,urbain,present,inconnu,non,50,55
+206,RL 819 طم (2),1600,35.824561,10.627434,35.824527,10.628537,moins_5m,poteau,correcte,absent,marquage,visible,aucune,oui,urbain,absent,non,oui,50,43
+207,RL 819 طم (2),1700,35.824527,10.628537,35.824419,10.629638,5m_ou_plus,arbre,absente,revetu,marquage,visible,aucune,non,urbain,encombre,non,oui,50,45
+208,RL 819 طم (3),0,35.824350,10.630198,35.824393,10.631304,5m_ou_plus,autre,absente,inconnu,aucune,efface,aucune,non,urbain,absent,oui,non,50,48
+209,RL 819 طم (3),100,35.824393,10.631304,35.824433,10.630792,5m_ou_plus,arbre,absente,non_revetu,marquage,inconnu,aucune,oui,urbain,encombre,non,oui,50,60
+210,RL 819 طم (6),0,35.824505,10.634470,35.824488,10.633365,5m_ou_plus,autre,absente,non_revetu,marquage,efface,aucune,non,urbain,present,non,oui,50,50
+211,RL 819 طم (6),100,35.824488,10.633365,35.824438,10.632258,moins_5m,poteau,absente,inconnu,marquage,visible,aucune,non,urbain,encombre,non,non,50,
+212,RL 819 طم (6),200,35.824438,10.632258,35.824479,10.631808,moins_5m,ouvrage,absente,revetu,marquage,efface,aucune,oui,urbain,present,inconnu,non,50,50
+213,RL 819 طم (6),300,35.824479,10.631808,35.824519,10.632916,aucun,aucun,absente,absent,tpc_ou_barriere,visible,aucune,non,urbain,absent,non,oui,50,
+214,RL 819 طم (6),400,35.824519,10.632916,35.824566,10.634024,moins_5m,arbre,absente,revetu,marquage,efface,aucune,non,urbain,present,non,non,50,53
+215,RL 819 طم (9),0,35.825117,10.610173,35.825040,10.611271,moins_5m,poteau,absente,non_revetu,marquage,visible,aucune,non,urbain,present,non,non,50,59
+216,RL 819 طم (9),100,35.825040,10.611271,35.824886,10.612364,moins_5m,fosse,inconnu,non_revetu,inconnu,absent,aucune,non,urbain,absent,non,oui,50,41
+217,RL 819 طم (9),200,35.824886,10.612364,35.824793,10.613466,moins_5m,ouvrage,extremite_dangereuse,revetu,aucune,visible,aucune,non,urbain,present,non,non,50,56
+218,RL 819 طم (9),300,35.824793,10.613466,35.824790,10.614574,5m_ou_plus,poteau,absente,absent,tpc_ou_barriere,visible,aucune,non,urbain,absent,non,inconnu,50,58
+219,RN1 (1),0,35.800507,10.620429,35.801403,10.620348,moins_5m,fosse,absente,revetu,aucune,visible,aucune,non,urbain,encombre,oui,oui,50,
+220,RN1 (1),100,35.801403,10.620348,35.802302,10.620347,moins_5m,autre,absente,non_revetu,aucune,visible,aucune,non,urbain,encombre,non,oui,50,59
+221,RN1 (1),200,35.802302,10.620347,35.803186,10.620534,aucun,aucun,absente,inconnu,marquage,visible,aucune,non,urbain,encombre,oui,non,50,56
+222,RN1 (1),300,35.803186,10.620534,35.804057,10.620808,5m_ou_plus,fosse,absente,revetu,marquage,visible,aucune,non,urbain,encombre,oui,non,50,41
+223,RN1 (1),400,35.804057,10.620808,35.804927,10.621090,moins_5m,arbre,absente,absent,marquage,visible,aucune,non,urbain,present,non,oui,50,46
+224,RN1 (1),500,35.804927,10.621090,35.805795,10.621376,aucun,aucun,absente,non_revetu,marquage,visible,aucune,non,urbain,present,non,oui,50,
+225,RN1 (1),600,35.805795,10.621376,35.806663,10.621666,moins_5m,poteau,absente,absent,marquage,visible,aucune,non,urbain,absent,non,oui,50,54
+226,RN1 (1),700,35.806663,10.621666,35.807531,10.621956,aucun,aucun,absente,revetu,marquage,visible,aucune,non,urbain,absent,oui,non,50,
+227,RN1 (1),800,35.807531,10.621956,35.808407,10.622203,moins_5m,poteau,absente,absent,marquage,visible,aucune,non,urbain,encombre,non,oui,50,
+228,RN1 (2),0,35.842702,10.617517,35.842232,10.618462,aucun,aucun,absente,non_revetu,tpc_ou_barriere,visible,aucune,non,urbain,encombre,non,oui,50,50
+229,RN1 (2),100,35.842232,10.618462,35.841681,10.619336,5m_ou_plus,poteau,absente,non_revetu,marquage,visible,aucune,non,urbain,encombre,non,oui,50,
+230,RN1 (2),200,35.841681,10.619336,35.841154,10.620235,moins_5m,arbre,absente,non_revetu,marquage,efface,aucune,non,urbain,present,oui,inconnu,50,51
+231,RN1 (2),300,35.841154,10.620235,35.840679,10.621177,5m_ou_plus,autre,absente,revetu,marquage,efface,aucune,non,urbain,inconnu,non,non,50,40
+232,RN1 (2),400,35.840679,10.621177,35.840118,10.622035,moins_5m,fosse,absente,non_revetu,aucune,visible,aucune,oui,urbain,absent,non,non,50,42
+233,RN1 (3),0,35.840144,10.622290,35.840148,10.622543,moins_5m,poteau,correcte,non_revetu,aucune,visible,aucune,oui,urbain,encombre,non,oui,50,
+234,RN1 (5),0,35.839837,10.622333,35.839814,10.622694,moins_5m,arbre,absente,non_revetu,marquage,visible,aucune,oui,urbain,inconnu,non,non,50,
+235,RN1 (6),0,35.839495,10.622865,35.838780,10.623538,aucun,aucun,absente,revetu,marquage,absent,aucune,non,urbain,encombre,non,oui,50,49
+236,RN1 (6),100,35.838780,10.623538,35.838071,10.624218,5m_ou_plus,ouvrage,extremite_dangereuse,non_revetu,tpc_ou_barriere,efface,inconnu,non,urbain,encombre,oui,oui,50,60
+237,RN1 (6),200,35.838071,10.624218,35.837511,10.625080,aucun,aucun,absente,non_revetu,marquage,visible,aucune,non,urbain,encombre,non,oui,50,52
+238,RN1 (6),300,35.837511,10.625080,35.836972,10.625959,moins_5m,poteau,absente,revetu,aucune,visible,aucune,non,urbain,encombre,non,non,50,41
+239,RN1 (6),400,35.836972,10.625959,35.836186,10.626498,5m_ou_plus,ouvrage,absente,non_revetu,tpc_ou_barriere,visible,aucune,non,urbain,encombre,non,oui,50,41
+240,RN1 (6),500,35.836186,10.626498,35.835389,10.627012,moins_5m,arbre,correcte,non_revetu,marquage,visible,aucune,non,urbain,absent,non,non,50,40
+241,RN1 (7),0,35.825878,10.634399,35.826259,10.634284,moins_5m,arbre,absente,revetu,marquage,visible,aucune,oui,urbain,absent,non,non,50,52
+242,RN1 (8),0,35.834676,10.627651,35.834097,10.628492,moins_5m,poteau,absente,absent,aucune,visible,aucune,oui,urbain,inconnu,oui,inconnu,50,55
+243,RN1 (8),100,35.834097,10.628492,35.833595,10.629411,5m_ou_plus,poteau,correcte,revetu,marquage,visible,aucune,non,urbain,present,non,oui,50,59
+244,RN1 (8),200,35.833595,10.629411,35.833077,10.630316,moins_5m,autre,absente,non_revetu,marquage,efface,aucune,non,urbain,encombre,non,non,50,57
+245,RN1 (8),300,35.833077,10.630316,35.832427,10.631075,moins_5m,arbre,absente,absent,marquage,visible,aucune,non,urbain,present,oui,oui,50,58
+246,RN1 (9),0,35.825806,10.634112,35.825012,10.634533,aucun,aucun,absente,inconnu,inconnu,visible,aucune,oui,urbain,encombre,oui,non,50,50
+247,RN1 (10),0,35.824494,10.634485,35.823608,10.634612,moins_5m,ouvrage,absente,non_revetu,marquage,visible,aucune,non,urbain,encombre,non,non,50,55
+248,RN1 (10),100,35.823608,10.634612,35.822710,10.634669,5m_ou_plus,arbre,absente,non_revetu,aucune,visible,aucune,non,urbain,absent,non,non,50,44
+249,RN1 (10),200,35.822710,10.634669,35.822374,10.634760,moins_5m,poteau,extremite_dangereuse,non_revetu,aucune,visible,aucune,oui,urbain,encombre,non,non,50,43
+250,RN1 (10),300,35.822374,10.634760,35.823273,10.634715,moins_5m,poteau,absente,revetu,marquage,efface,t,non,urbain,present,non,oui,50,
+251,RN1 (10),400,35.823273,10.634715,35.824171,10.634669,moins_5m,ouvrage,absente,inconnu,marquage,efface,aucune,non,urbain,encombre,non,oui,50,43
+252,RN1 (11),0,35.813770,10.629301,35.814499,10.629919,moins_5m,poteau,absente,absent,marquage,visible,aucune,oui,urbain,encombre,inconnu,non,50,
+253,RN1 (11),100,35.814499,10.629919,35.815337,10.630306,moins_5m,poteau,absente,non_revetu,aucune,efface,aucune,non,urbain,encombre,non,oui,50,43
+254,RN1 (11),200,35.815337,10.630306,35.816189,10.630661,moins_5m,arbre,absente,non_revetu,marquage,visible,aucune,non,urbain,encombre,non,oui,50,
+255,RN1 (11),300,35.816189,10.630661,35.817043,10.631007,5m_ou_plus,arbre,absente,revetu,aucune,efface,aucune,non,urbain,encombre,non,oui,50,53
+256,RN1 (11),400,35.817043,10.631007,35.817876,10.631424,5m_ou_plus,poteau,absente,revetu,marquage,efface,aucune,non,urbain,absent,oui,oui,50,60
+257,RN1 (11),500,35.817876,10.631424,35.818676,10.631917,5m_ou_plus,poteau,correcte,absent,tpc_ou_barriere,efface,aucune,non,urbain,present,oui,oui,50,51
+258,RN1 (12),0,35.811615,10.626293,35.812168,10.627162,inconnu,inconnu,absente,non_revetu,marquage,efface,aucune,non,urbain,present,non,non,50,52
+259,RN1 (12),100,35.812168,10.627162,35.812696,10.628060,moins_5m,arbre,absente,non_revetu,inconnu,visible,t,non,urbain,absent,oui,non,50,53
+260,RN1 (12),200,35.812696,10.628060,35.813224,10.628957,aucun,aucun,correcte,inconnu,tpc_ou_barriere,efface,aucune,non,urbain,encombre,non,oui,50,
+261,RN1 (13),0,35.813631,10.629213,35.813007,10.628437,moins_5m,arbre,absente,non_revetu,tpc_ou_barriere,visible,aucune,oui,urbain,encombre,non,non,50,58
+262,RN1 (13),100,35.813007,10.628437,35.812477,10.627541,moins_5m,poteau,absente,non_revetu,marquage,visible,aucune,non,urbain,absent,non,non,50,
+263,RN1 (13),200,35.812477,10.627541,35.811947,10.626645,moins_5m,autre,correcte,inconnu,marquage,visible,aucune,non,urbain,absent,non,oui,50,47
+264,RN1 (14),0,35.813621,10.629616,35.814471,10.629980,moins_5m,fosse,correcte,non_revetu,marquage,visible,t,non,urbain,present,non,non,50,
+265,RN1 (15),0,35.821973,10.634625,35.821973,10.634645,moins_5m,poteau,inconnu,non_revetu,aucune,visible,aucune,oui,urbain,absent,non,oui,50,53
+266,RN1 (16),0,35.824613,10.634651,35.825505,10.634533,5m_ou_plus,arbre,absente,revetu,aucune,visible,aucune,non,urbain,inconnu,inconnu,oui,50,56
+267,RN1 (17),0,35.811615,10.625981,35.810985,10.625194,moins_5m,arbre,absente,revetu,marquage,visible,aucune,non,urbain,absent,non,non,50,43
+268,RN1 (17),100,35.810985,10.625194,35.810375,10.624378,5m_ou_plus,poteau,absente,absent,marquage,absent,aucune,non,urbain,encombre,non,non,50,55
+269,RN1 (17),200,35.810375,10.624378,35.809767,10.623562,aucun,aucun,absente,non_revetu,marquage,visible,aucune,non,urbain,inconnu,non,oui,50,
+270,RN1 (17),300,35.809767,10.623562,35.809159,10.622744,moins_5m,poteau,absente,non_revetu,marquage,visible,aucune,non,urbain,absent,non,oui,50,50
+271,RN1 (18),0,35.808716,10.622481,35.809396,10.623188,5m_ou_plus,arbre,absente,absent,marquage,visible,x,oui,urbain,present,non,non,50,
+272,RN1 (18),100,35.809396,10.623188,35.810000,10.624009,5m_ou_plus,fosse,absente,revetu,aucune,visible,aucune,non,urbain,present,non,oui,50,56
+273,RN1 (18),200,35.810000,10.624009,35.810612,10.624821,moins_5m,arbre,correcte,revetu,marquage,absent,aucune,non,urbain,present,non,oui,50,
+274,RN1 (18),300,35.810612,10.624821,35.811217,10.625642,5m_ou_plus,ouvrage,absente,non_revetu,aucune,visible,aucune,non,urbain,encombre,non,non,50,43
+275,RN1 (19),0,35.827808,10.633677,35.827293,10.633827,moins_5m,fosse,absente,non_revetu,marquage,inconnu,aucune,non,urbain,present,non,non,50,55
+276,RN1 (19),100,35.827293,10.633827,35.826445,10.634197,5m_ou_plus,poteau,absente,non_revetu,marquage,inconnu,aucune,non,urbain,present,oui,oui,50,57
+277,RN1 (22),0,35.847567,10.610336,35.846921,10.611109,5m_ou_plus,arbre,absente,revetu,marquage,visible,aucune,non,urbain,absent,non,oui,50,
+278,RN1 (22),100,35.846921,10.611109,35.846261,10.611862,moins_5m,arbre,absente,revetu,marquage,visible,aucune,non,urbain,encombre,non,oui,50,
+279,RN1 (22),200,35.846261,10.611862,35.845609,10.612626,5m_ou_plus,poteau,absente,revetu,marquage,visible,aucune,non,urbain,encombre,oui,oui,50,49
+280,RN1 (22),300,35.845609,10.612626,35.844947,10.613376,5m_ou_plus,fosse,absente,non_revetu,marquage,absent,aucune,non,urbain,present,non,oui,50,58
+281,RN1 (22),400,35.844947,10.613376,35.844391,10.614245,aucun,aucun,extremite_dangereuse,absent,marquage,visible,giratoire,non,urbain,absent,non,oui,50,51
+282,RN1 (22),500,35.844391,10.614245,35.843895,10.615170,moins_5m,arbre,absente,non_revetu,marquage,efface,aucune,non,urbain,absent,oui,oui,50,50
+283,RN1 (22),600,35.843895,10.615170,35.843439,10.616127,5m_ou_plus,poteau,absente,non_revetu,marquage,visible,aucune,non,urbain,encombre,non,oui,50,42
+284,RN1 (22),700,35.843439,10.616127,35.843008,10.617098,5m_ou_plus,fosse,absente,non_revetu,marquage,efface,aucune,non,urbain,absent,non,non,50,43
+285,RN1 (23),0,35.842449,10.618057,35.842746,10.617603,moins_5m,arbre,correcte,absent,marquage,visible,aucune,oui,urbain,encombre,non,non,50,
+286,RN1 (25),0,35.831742,10.631633,35.832084,10.631170,inconnu,inconnu,extremite_dangereuse,inconnu,marquage,efface,t,oui,urbain,encombre,non,non,50,55
+287,RN1 (26),0,35.831651,10.631486,35.830874,10.632036,5m_ou_plus,arbre,correcte,non_revetu,marquage,visible,aucune,non,urbain,present,non,oui,50,44
+288,RN1 (26),100,35.830874,10.632036,35.830059,10.632505,moins_5m,poteau,extremite_dangereuse,non_revetu,marquage,visible,inconnu,non,urbain,absent,non,non,50,44
+289,RN1 (27),0,35.833303,10.629890,35.832699,10.630701,moins_5m,fosse,extremite_dangereuse,non_revetu,aucune,visible,aucune,non,urbain,absent,non,oui,50,52
+290,RN1 (28),0,35.813742,10.629262,35.813798,10.629398,5m_ou_plus,poteau,absente,non_revetu,marquage,visible,aucune,oui,urbain,absent,non,oui,50,
+291,RN1 (31),0,35.820054,10.632580,35.820740,10.633289,5m_ou_plus,poteau,absente,non_revetu,marquage,visible,aucune,non,urbain,encombre,non,oui,50,58
+292,RN1 (31),100,35.820740,10.633289,35.821442,10.633983,5m_ou_plus,poteau,absente,absent,marquage,visible,t,non,urbain,encombre,non,oui,50,49
+293,RN1 (32),0,35.807718,10.622019,35.808569,10.622373,aucun,aucun,absente,non_revetu,marquage,visible,aucune,non,urbain,present,non,non,50,42
+294,RN1 (46),0,35.828985,10.633048,35.828151,10.633459,inconnu,inconnu,absente,non_revetu,marquage,efface,x,non,urbain,absent,non,non,50,51
+295,RN12 (1),0,35.803547,10.614950,35.804156,10.615765,moins_5m,poteau,absente,revetu,marquage,efface,aucune,non,urbain,encombre,oui,oui,50,
+296,RN12 (1),100,35.804156,10.615765,35.804745,10.616604,moins_5m,fosse,absente,absent,marquage,visible,aucune,non,urbain,absent,non,oui,50,
+297,RN12 (1),200,35.804745,10.616604,35.805333,10.617442,moins_5m,poteau,absente,revetu,marquage,absent,aucune,non,urbain,absent,oui,oui,50,43
+298,RN12 (1),300,35.805333,10.617442,35.805918,10.618285,moins_5m,fosse,absente,revetu,marquage,efface,aucune,non,urbain,present,oui,oui,50,
+299,RN12 (1),400,35.805918,10.618285,35.806509,10.619120,aucun,aucun,extremite_dangereuse,inconnu,marquage,visible,aucune,non,urbain,absent,non,oui,50,
+300,RN12 (1),500,35.806509,10.619120,35.807102,10.619954,moins_5m,arbre,absente,non_revetu,marquage,visible,t,non,urbain,present,non,oui,50,41
+301,RN12 (1),600,35.807102,10.619954,35.807687,10.620796,moins_5m,arbre,absente,non_revetu,aucune,efface,aucune,non,urbain,inconnu,non,non,50,56
+302,RN12 (1),700,35.807687,10.620796,35.808274,10.621636,5m_ou_plus,poteau,absente,non_revetu,marquage,visible,t,non,urbain,absent,oui,non,50,60
+303,RR82 (2),0,35.821731,10.634904,35.820882,10.635269,aucun,aucun,absente,non_revetu,inconnu,absent,aucune,non,urbain,present,inconnu,oui,50,50
+304,RR82 (2),100,35.820882,10.635269,35.820033,10.635637,moins_5m,arbre,absente,revetu,aucune,efface,aucune,non,urbain,present,non,oui,50,52
+305,RR82 (3),0,35.807167,10.650396,35.807187,10.650633,moins_5m,poteau,absente,non_revetu,aucune,efface,aucune,oui,urbain,encombre,non,oui,50,58
+306,RR82 (4),0,35.807193,10.650449,35.806994,10.650213,aucun,aucun,inconnu,non_revetu,tpc_ou_barriere,visible,aucune,oui,urbain,present,non,oui,50,60
+307,RR82 (5),0,35.806876,10.650432,35.806265,10.651244,moins_5m,poteau,absente,inconnu,marquage,inconnu,aucune,non,urbain,present,non,oui,50,46
+308,RR82 (5),100,35.806265,10.651244,35.805617,10.652013,moins_5m,arbre,absente,non_revetu,marquage,visible,aucune,non,urbain,encombre,non,non,50,43
+309,RR82 (5),200,35.805617,10.652013,35.804964,10.652775,5m_ou_plus,poteau,absente,non_revetu,marquage,visible,aucune,non,urbain,absent,non,oui,50,45
+310,RR82 (5),300,35.804964,10.652775,35.804304,10.653529,5m_ou_plus,poteau,extremite_dangereuse,non_revetu,marquage,absent,aucune,non,urbain,encombre,non,oui,50,42
+311,RR82 (5),400,35.804304,10.653529,35.803653,10.654294,5m_ou_plus,ouvrage,absente,revetu,marquage,efface,aucune,non,urbain,present,oui,inconnu,50,48
+312,RR82 (5),500,35.803653,10.654294,35.803001,10.655057,5m_ou_plus,poteau,correcte,absent,marquage,visible,aucune,non,urbain,present,non,non,50,43
+313,RR82 (5),600,35.803001,10.655057,35.802356,10.655830,5m_ou_plus,ouvrage,extremite_dangereuse,absent,marquage,efface,aucune,non,urbain,present,non,oui,50,58
+314,RR82 (5),700,35.802356,10.655830,35.801724,10.656619,moins_5m,arbre,absente,revetu,marquage,visible,aucune,non,urbain,present,non,oui,50,47
+315,RR82 (6),0,35.819527,10.635807,35.818696,10.636227,moins_5m,poteau,absente,non_revetu,tpc_ou_barriere,efface,aucune,non,urbain,present,non,oui,50,50
+316,RR82 (6),100,35.818696,10.636227,35.818549,10.636376,aucun,aucun,absente,non_revetu,marquage,efface,aucune,oui,urbain,absent,non,oui,50,50
+317,RR82 (6),200,35.818549,10.636376,35.819384,10.635969,moins_5m,poteau,absente,non_revetu,marquage,efface,aucune,non,urbain,encombre,non,oui,50,55
+318,RR82 (7),0,35.814981,10.640098,35.814230,10.640699,aucun,aucun,absente,revetu,inconnu,inconnu,aucune,non,urbain,present,non,oui,50,48
+319,RR82 (7),100,35.814230,10.640699,35.813528,10.641393,5m_ou_plus,poteau,absente,non_revetu,marquage,visible,aucune,non,urbain,absent,oui,non,50,55
+320,RR82 (7),200,35.813528,10.641393,35.812853,10.642126,moins_5m,arbre,absente,revetu,aucune,efface,aucune,non,urbain,present,non,oui,50,52
+321,RR82 (7),300,35.812853,10.642126,35.812175,10.642854,5m_ou_plus,fosse,absente,non_revetu,marquage,visible,aucune,non,urbain,encombre,non,non,50,51
+322,RR82 (7),400,35.812175,10.642854,35.811484,10.643564,moins_5m,ouvrage,absente,revetu,marquage,visible,aucune,non,urbain,encombre,oui,non,50,48
+323,RR82 (7),500,35.811484,10.643564,35.810846,10.644341,5m_ou_plus,fosse,absente,non_revetu,aucune,visible,giratoire,non,urbain,absent,oui,non,50,55
+324,RR82 (7),600,35.810846,10.644341,35.810295,10.645216,moins_5m,poteau,absente,non_revetu,marquage,efface,aucune,non,urbain,present,oui,non,50,53
+325,RR82 (7),700,35.810295,10.645216,35.809730,10.646079,aucun,aucun,absente,non_revetu,inconnu,visible,aucune,non,urbain,absent,oui,oui,50,50
+326,RR82 (7),800,35.809730,10.646079,35.809161,10.646938,aucun,aucun,absente,absent,marquage,efface,aucune,non,urbain,absent,non,oui,50,52
+327,RR82 (7),900,35.809161,10.646938,35.808591,10.647796,moins_5m,ouvrage,absente,non_revetu,marquage,efface,aucune,non,urbain,present,non,oui,50,58
+328,RR82 (7),1000,35.808591,10.647796,35.808020,10.648652,5m_ou_plus,poteau,absente,non_revetu,marquage,efface,aucune,non,urbain,encombre,non,non,50,44
+329,RR82 (7),1100,35.808020,10.648652,35.807466,10.649526,5m_ou_plus,poteau,absente,non_revetu,marquage,visible,t,non,urbain,inconnu,non,oui,50,52
+330,RR82 (9),0,35.815027,10.639896,35.815756,10.639256,moins_5m,arbre,absente,non_revetu,aucune,efface,aucune,non,urbain,absent,inconnu,non,50,
+331,RR82 (9),100,35.815756,10.639256,35.816477,10.638594,5m_ou_plus,arbre,absente,non_revetu,aucune,efface,aucune,non,urbain,absent,non,non,50,
+332,RR82 (9),200,35.816477,10.638594,35.817183,10.637907,moins_5m,poteau,absente,absent,aucune,visible,inconnu,non,urbain,absent,oui,oui,50,52
+333,RR82 (9),300,35.817183,10.637907,35.817841,10.637151,moins_5m,poteau,absente,non_revetu,tpc_ou_barriere,efface,aucune,non,urbain,encombre,non,oui,50,50
+334,RR82 (9),400,35.817841,10.637151,35.818280,10.636665,5m_ou_plus,poteau,absente,absent,marquage,efface,aucune,oui,urbain,encombre,non,oui,50,49
+335,RR82 (12),0,35.801535,10.657025,35.802144,10.656211,5m_ou_plus,poteau,absente,absent,marquage,visible,aucune,non,urbain,absent,oui,oui,50,57
+336,RR82 (12),100,35.802144,10.656211,35.802787,10.655435,moins_5m,poteau,correcte,non_revetu,marquage,efface,aucune,non,urbain,present,oui,oui,50,
+337,RR82 (12),200,35.802787,10.655435,35.803435,10.654667,5m_ou_plus,arbre,absente,non_revetu,tpc_ou_barriere,visible,aucune,non,urbain,absent,oui,oui,50,
+338,RR82 (12),300,35.803435,10.654667,35.804088,10.653904,moins_5m,arbre,absente,non_revetu,marquage,efface,aucune,non,urbain,present,non,oui,50,47
+339,RR82 (12),400,35.804088,10.653904,35.804740,10.653140,moins_5m,fosse,inconnu,revetu,inconnu,visible,aucune,non,urbain,encombre,non,non,50,
+340,RR82 (12),500,35.804740,10.653140,35.805392,10.652377,moins_5m,fosse,absente,non_revetu,tpc_ou_barriere,visible,aucune,non,urbain,absent,inconnu,oui,50,44
+341,RR82 (12),600,35.805392,10.652377,35.806046,10.651616,5m_ou_plus,arbre,absente,non_revetu,aucune,efface,aucune,non,urbain,absent,non,oui,50,
+342,RR82 (12),700,35.806046,10.651616,35.806736,10.650916,5m_ou_plus,arbre,absente,revetu,marquage,efface,aucune,non,urbain,present,non,non,50,40
+343,Route de la Corniche,0,35.843101,10.624725,35.842373,10.624130,moins_5m,autre,correcte,absent,marquage,efface,aucune,oui,urbain,encombre,non,oui,50,51
+344,Route de la Corniche,100,35.842373,10.624130,35.841920,10.623186,moins_5m,poteau,absente,non_revetu,marquage,visible,aucune,non,urbain,present,oui,non,50,53
+345,Route de la Corniche,200,35.841920,10.623186,35.841152,10.622678,aucun,aucun,absente,revetu,aucune,visible,aucune,oui,urbain,absent,oui,oui,50,
+346,Route de la Corniche,300,35.841152,10.622678,35.840293,10.622367,moins_5m,poteau,extremite_dangereuse,non_revetu,marquage,efface,aucune,non,urbain,encombre,oui,non,50,50
+347,Rue Abdelhamid Essakka (1),0,35.810464,10.627294,35.809958,10.628193,5m_ou_plus,arbre,absente,non_revetu,aucune,visible,aucune,oui,urbain,encombre,non,non,50,60
+348,Rue Abdelhamid Essakka (2),0,35.811897,10.625968,35.812546,10.625202,moins_5m,poteau,absente,non_revetu,aucune,visible,aucune,non,urbain,inconnu,oui,non,50,48
+349,Rue Abdelhamid Essakka (2),100,35.812546,10.625202,35.813219,10.624465,inconnu,inconnu,absente,absent,marquage,efface,aucune,non,urbain,encombre,oui,non,50,
+350,Rue Abdelhamid Essakka (2),200,35.813219,10.624465,35.813890,10.623727,moins_5m,poteau,absente,non_revetu,marquage,efface,aucune,non,urbain,present,oui,oui,50,56
+351,Rue Abdelhamid Essakka (2),300,35.813890,10.623727,35.814555,10.622982,moins_5m,poteau,absente,non_revetu,marquage,visible,aucune,non,urbain,present,non,oui,50,44
+352,Rue Abdelhamid Essakka (2),400,35.814555,10.622982,35.815153,10.622157,moins_5m,autre,absente,inconnu,marquage,absent,aucune,non,urbain,present,non,non,50,58
+353,Rue Abdelhamid Essakka (2),500,35.815153,10.622157,35.815684,10.621263,aucun,aucun,absente,revetu,marquage,visible,aucune,non,urbain,encombre,non,non,50,48
+354,Rue Abdelhamid Essakka (2),600,35.815684,10.621263,35.816305,10.620464,moins_5m,autre,absente,non_revetu,marquage,visible,aucune,non,urbain,encombre,oui,oui,50,
+355,Rue Abdelhamid Essakka (2),700,35.816305,10.620464,35.817082,10.619915,moins_5m,ouvrage,inconnu,non_revetu,marquage,efface,aucune,non,urbain,inconnu,oui,non,50,42
+356,Rue Abdelhamid Essakka (3),0,35.817608,10.619484,35.818425,10.619187,aucun,aucun,inconnu,absent,marquage,absent,x,oui,urbain,present,non,non,50,59
+357,Rue Abdelhamid Essakka (3),100,35.818425,10.619187,35.819248,10.618795,5m_ou_plus,poteau,absente,revetu,marquage,visible,aucune,oui,urbain,encombre,non,oui,50,41
+358,Rue Abdelhamid Essakka (3),200,35.819248,10.618795,35.819934,10.618082,aucun,aucun,absente,absent,marquage,visible,aucune,non,urbain,encombre,non,oui,50,47
+359,Rue Abdelhamid Essakka (3),300,35.819934,10.618082,35.820516,10.617237,aucun,aucun,absente,revetu,marquage,visible,aucune,non,urbain,encombre,oui,oui,50,47
+360,Rue Abdelhamid Lasska (1),0,35.820742,10.626139,35.821596,10.625795,aucun,aucun,absente,non_revetu,aucune,efface,aucune,non,urbain,present,oui,oui,50,57
+361,Rue Abdelhamid Lasska (1),100,35.821596,10.625795,35.822389,10.625274,moins_5m,ouvrage,absente,non_revetu,marquage,efface,inconnu,non,urbain,encombre,non,oui,50,
+362,Rue Abdelhamid Lasska (1),200,35.822389,10.625274,35.823198,10.624802,5m_ou_plus,arbre,correcte,absent,marquage,visible,aucune,non,urbain,encombre,non,oui,50,
+363,Rue Abdelhamid Lasska (1),300,35.823198,10.624802,35.824091,10.624695,moins_5m,arbre,absente,absent,marquage,efface,aucune,non,urbain,present,non,oui,50,50
+364,Rue Abou Zamaa el-Balaoui (1),0,35.814101,10.636780,35.814231,10.637868,aucun,aucun,absente,non_revetu,marquage,visible,aucune,oui,urbain,absent,non,oui,50,52
+365,Rue Abou Zamaa el-Balaoui (1),100,35.814231,10.637868,35.814533,10.638911,moins_5m,autre,inconnu,revetu,marquage,visible,aucune,non,urbain,present,non,non,50,
+366,Rue Abou Zamaa el-Balaoui (1),200,35.814533,10.638911,35.814879,10.639932,aucun,aucun,extremite_dangereuse,revetu,marquage,visible,aucune,non,urbain,present,non,oui,50,
+367,Rue Duha (1),0,35.809898,10.633864,35.809602,10.632817,aucun,aucun,absente,revetu,marquage,visible,aucune,non,urbain,absent,non,oui,50,55
+368,Rue Duha (1),100,35.809602,10.632817,35.809481,10.631745,moins_5m,poteau,absente,non_revetu,marquage,visible,aucune,oui,urbain,encombre,non,oui,50,41
+369,Rue El Yosr (1),0,35.813719,10.630599,35.813180,10.631294,moins_5m,ouvrage,absente,revetu,marquage,visible,aucune,oui,urbain,present,non,oui,50,51
+370,Rue El Yosr (1),100,35.813180,10.631294,35.813387,10.632299,aucun,aucun,absente,non_revetu,marquage,visible,aucune,oui,urbain,encombre,oui,non,50,49
+371,Rue El Yosr (1),200,35.813387,10.632299,35.813650,10.633357,5m_ou_plus,fosse,correcte,revetu,marquage,visible,aucune,non,urbain,absent,inconnu,oui,50,44
+372,Rue El Yosr (1),300,35.813650,10.633357,35.813850,10.634438,aucun,aucun,absente,non_revetu,marquage,visible,aucune,non,urbain,encombre,non,non,50,
+373,Rue El Yosr (1),400,35.813850,10.634438,35.814028,10.635525,aucun,aucun,absente,non_revetu,marquage,efface,aucune,non,urbain,present,non,non,50,59
+374,Rue El Yosr (1),500,35.814028,10.635525,35.813998,10.636631,aucun,aucun,absente,non_revetu,marquage,absent,aucune,non,urbain,encombre,non,inconnu,50,
+375,Rue Khalifa El Karoui (1),0,35.835257,10.613185,35.834815,10.614148,aucun,aucun,absente,revetu,marquage,visible,aucune,non,urbain,encombre,oui,oui,50,49
+376,Rue Khalifa El Karoui (1),100,35.834815,10.614148,35.834367,10.615110,moins_5m,fosse,absente,non_revetu,tpc_ou_barriere,visible,aucune,non,urbain,encombre,non,oui,50,49
+377,Rue Khalifa El Karoui (1),200,35.834367,10.615110,35.833997,10.616118,5m_ou_plus,autre,absente,absent,aucune,visible,aucune,non,urbain,absent,non,oui,50,
+378,Rue Khalifa El Karoui (2),0,35.834030,10.616207,35.834399,10.615198,aucun,aucun,absente,non_revetu,marquage,efface,t,non,urbain,absent,non,non,50,
+379,Rue Khalifa El Karoui (2),100,35.834399,10.615198,35.834850,10.614238,5m_ou_plus,arbre,absente,non_revetu,marquage,visible,aucune,non,urbain,present,non,oui,50,
+380,Rue Khalifa El Karoui (2),200,35.834850,10.614238,35.835324,10.613296,aucun,aucun,absente,revetu,marquage,efface,aucune,non,urbain,encombre,oui,oui,50,43
+381,Rue Sahbene Ibn Mail,0,35.829394,10.632801,35.829328,10.631720,moins_5m,poteau,absente,revetu,aucune,efface,t,oui,urbain,encombre,non,oui,50,
+382,Rue d'Algérie,0,35.833610,10.639657,35.832727,10.639597,moins_5m,arbre,absente,non_revetu,marquage,visible,aucune,oui,urbain,encombre,non,oui,50,51
+383,Rue d'Algérie,100,35.832727,10.639597,35.831844,10.639481,moins_5m,ouvrage,absente,non_revetu,marquage,absent,aucune,oui,urbain,absent,non,oui,50,50
+384,Rue d'Algérie,200,35.831844,10.639481,35.830945,10.639507,aucun,aucun,inconnu,inconnu,marquage,absent,aucune,non,urbain,encombre,non,oui,50,
+385,Rue des Catacombes (1),0,35.813789,10.629483,35.814270,10.628546,moins_5m,poteau,absente,non_revetu,marquage,efface,x,non,urbain,encombre,non,oui,50,46
+386,Rue des Catacombes (1),100,35.814270,10.628546,35.814771,10.627630,inconnu,inconnu,absente,revetu,marquage,efface,aucune,non,urbain,encombre,non,oui,50,46
+387,Rue des Catacombes (1),200,35.814771,10.627630,35.815565,10.627169,moins_5m,poteau,absente,non_revetu,aucune,visible,aucune,oui,urbain,present,non,oui,50,44
+388,Rue des Catacombes (1),300,35.815565,10.627169,35.816452,10.626996,aucun,aucun,absente,revetu,marquage,efface,aucune,non,urbain,absent,non,oui,50,
+389,Rue des Catacombes (1),400,35.816452,10.626996,35.817322,10.626724,moins_5m,poteau,absente,non_revetu,marquage,absent,t,non,urbain,absent,non,oui,50,51
+390,Rue des Catacombes (1),500,35.817322,10.626724,35.818111,10.626203,5m_ou_plus,arbre,absente,non_revetu,marquage,absent,aucune,non,urbain,present,oui,non,50,45
+391,Rue des Catacombes (1),600,35.818111,10.626203,35.818975,10.626225,moins_5m,fosse,absente,absent,marquage,visible,t,oui,urbain,encombre,oui,oui,50,42
+392,Rue des Catacombes (1),700,35.818975,10.626225,35.819842,10.626519,moins_5m,arbre,absente,absent,marquage,visible,aucune,non,urbain,encombre,oui,oui,50,
+393,Rue des Catacombes (2),0,35.816571,10.626945,35.815678,10.627068,moins_5m,arbre,absente,non_revetu,marquage,visible,aucune,non,urbain,absent,oui,non,50,
+394,Rue des Catacombes (2),100,35.815678,10.627068,35.814846,10.627449,moins_5m,arbre,absente,revetu,marquage,absent,aucune,oui,urbain,absent,oui,oui,50,50
+395,Rue des Catacombes (2),200,35.814846,10.627449,35.814310,10.628333,aucun,aucun,correcte,absent,marquage,visible,aucune,non,urbain,encombre,non,oui,50,51
+396,Rue des Catacombes (2),300,35.814310,10.628333,35.813730,10.629154,moins_5m,arbre,correcte,non_revetu,marquage,visible,aucune,oui,urbain,absent,non,non,50,55
+397,Rue du 18 Janvier 1952 (1),0,35.818942,10.632330,35.819130,10.633414,aucun,aucun,correcte,absent,aucune,visible,aucune,non,urbain,present,non,oui,50,43
+398,Rue du 18 Janvier 1952 (1),100,35.819130,10.633414,35.819323,10.634497,moins_5m,arbre,absente,revetu,tpc_ou_barriere,efface,aucune,non,urbain,absent,oui,non,50,55
+399,Rue du 18 Janvier 1952 (2),0,35.821687,10.639791,35.821170,10.638891,moins_5m,arbre,correcte,absent,aucune,efface,aucune,non,urbain,encombre,non,non,50,46
+400,Rue du 18 Janvier 1952 (2),100,35.821170,10.638891,35.820693,10.637951,5m_ou_plus,poteau,absente,absent,tpc_ou_barriere,visible,aucune,non,urbain,present,non,non,50,54
+401,Rue du 18 Janvier 1952 (2),200,35.820693,10.637951,35.820215,10.637012,moins_5m,ouvrage,absente,revetu,marquage,visible,aucune,non,urbain,absent,non,non,50,52
+402,Rue du 18 Janvier 1952 (2),300,35.820215,10.637012,35.819726,10.636081,moins_5m,ouvrage,absente,non_revetu,aucune,absent,aucune,non,urbain,inconnu,non,non,50,51
+403,Rue du 1er Juin 1955 (1),0,35.803460,10.634962,35.804296,10.635352,5m_ou_plus,poteau,absente,revetu,marquage,visible,aucune,non,urbain,encombre,oui,non,50,
+404,Rue du 1er Juin 1955 (1),100,35.804296,10.635352,35.805187,10.635471,moins_5m,fosse,absente,revetu,aucune,visible,aucune,non,urbain,absent,oui,non,50,44
+405,Rue du 1er Juin 1955 (1),200,35.805187,10.635471,35.806084,10.635409,5m_ou_plus,arbre,absente,revetu,marquage,efface,t,non,urbain,encombre,non,non,50,
+406,Rue du 1er Juin 1955 (1),300,35.806084,10.635409,35.806978,10.635521,moins_5m,arbre,absente,revetu,marquage,visible,aucune,non,urbain,absent,non,oui,50,40
+407,Rue du 1er Juin 1955 (1),400,35.806978,10.635521,35.807865,10.635700,moins_5m,ouvrage,absente,non_revetu,marquage,efface,inconnu,non,urbain,absent,non,non,50,60
+408,Rue du 1er Juin 1955 (1),500,35.807865,10.635700,35.808748,10.635916,inconnu,inconnu,correcte,revetu,tpc_ou_barriere,visible,aucune,non,urbain,encombre,non,non,50,51
+409,Rue du 1er Juin 1955 (1),600,35.808748,10.635916,35.809626,10.636154,5m_ou_plus,arbre,absente,non_revetu,marquage,visible,aucune,non,urbain,absent,non,oui,50,48
+410,Rue du 1er Juin 1955 (1),700,35.809626,10.636154,35.810505,10.636385,5m_ou_plus,autre,absente,revetu,marquage,visible,aucune,non,urbain,encombre,non,oui,50,57
+411,Rue du 1er Juin 1955 (1),800,35.810505,10.636385,35.811390,10.636575,moins_5m,arbre,absente,non_revetu,marquage,visible,aucune,non,urbain,absent,non,oui,50,56
+412,Rue du 1er Juin 1955 (1),900,35.811390,10.636575,35.812289,10.636618,moins_5m,arbre,absente,revetu,marquage,visible,aucune,non,urbain,absent,oui,non,50,44
+413,Rue du 1er Juin 1955 (1),1000,35.812289,10.636618,35.813186,10.636688,moins_5m,fosse,absente,non_revetu,tpc_ou_barriere,efface,aucune,non,urbain,encombre,non,oui,50,49
+414,Rue du 1er Juin 1955 (3),0,35.798774,10.632662,35.799599,10.633087,moins_5m,poteau,absente,revetu,aucune,absent,aucune,non,urbain,present,non,oui,50,43
+415,Rue du 1er Juin 1955 (3),100,35.799599,10.633087,35.800309,10.633767,moins_5m,arbre,extremite_dangereuse,non_revetu,aucune,efface,aucune,non,urbain,present,non,non,50,42
+416,Rue du 1er Juin 1955 (3),200,35.800309,10.633767,35.801141,10.634166,moins_5m,poteau,absente,revetu,marquage,visible,inconnu,non,urbain,encombre,non,non,50,60
+417,Rue du 1er Juin 1955 (3),300,35.801141,10.634166,35.802013,10.634440,5m_ou_plus,ouvrage,extremite_dangereuse,absent,inconnu,visible,aucune,non,urbain,encombre,non,oui,50,40
+418,Rue du 1er Juin 1955 (3),400,35.802013,10.634440,35.802873,10.634758,moins_5m,arbre,absente,non_revetu,marquage,visible,aucune,non,urbain,absent,oui,oui,50,50
+419,Rue du Niger (1),0,35.809722,10.629776,35.809582,10.630871,aucun,aucun,absente,revetu,marquage,efface,aucune,non,urbain,encombre,non,non,50,
