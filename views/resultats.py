@@ -1,7 +1,9 @@
 import pandas as pd
 import streamlit as st
+from streamlit_folium import st_folium
 
 from core.scoring import score_segments
+from ui.map import COLORS, build_map
 
 st.title("Résultats")
 
@@ -24,9 +26,16 @@ counts = results["etoiles"].value_counts().reindex(range(1, 6), fill_value=0)
 st.bar_chart(pd.DataFrame({"Étoiles": counts.index, "Tronçons": counts.values}),
              x="Étoiles", y="Tronçons")
 
-st.subheader("Détail par tronçon")
+st.subheader("Carte")
 routes = st.multiselect("Routes", sorted(results["route"].unique()), placeholder="Toutes les routes")
 shown = results[results["route"].isin(routes)] if routes else results
+# returned_objects=[]: moving the map does not rerun the page
+st_folium(build_map(shown), use_container_width=True, height=500, returned_objects=[])
+st.markdown(" &nbsp; ".join(
+    f"<span style='color:{color}'>&#9632;</span> {stars}★ {text}"
+    for stars, (color, text) in COLORS.items()), unsafe_allow_html=True)
+
+st.subheader("Détail par tronçon")
 st.dataframe(
     shown[["segment_id", "route", "pk_debut", "etoiles", "score", "vitesse", "plafonne",
            "completude", "problemes", "problemes_pietons"]].sort_values(["etoiles", "score"]),
