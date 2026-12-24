@@ -10,7 +10,7 @@ st.title("Résultats")
 segments = st.session_state.get("segments")
 if segments is None:
     st.info("Importez d’abord un fichier CSV.")
-    st.page_link("views/import_csv.py", label="Aller à l’import")
+    st.page_link("views/accueil.py", label="Aller à l’accueil")
     st.stop()
 
 results = score_segments(segments)
