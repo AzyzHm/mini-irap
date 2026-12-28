@@ -1,4 +1,6 @@
 import json
+import logging
+
 
 import streamlit as st
 
@@ -26,10 +28,11 @@ if st.button("Rédiger les commentaires avec Gemini", type="primary"):
         with st.spinner("Rédaction en cours…"):
             st.session_state["report_text"] = (key, write_text(facts))
     except RuntimeError as error:
+        logging.exception("Report refused")
         st.error(str(error))
     except Exception as error:  # network, quota, invalid key or model
-        st.error(f"Échec de l’appel à Gemini ({type(error).__name__}). "
-                 "Vérifiez la connexion, la clé et le quota.")
+        logging.exception("Gemini call failed")
+        st.error(f"Échec de l’appel à Gemini ({type(error).__name__}) : {error}")
 
 saved_key, text = st.session_state.get("report_text", (None, None))
 if saved_key != key:

@@ -91,7 +91,9 @@ def write_text(facts, client=None, attempts=2):
         key = os.getenv("GEMINI_API_KEY")
         if not key:
             raise RuntimeError("Clé absente : ajoutez GEMINI_API_KEY dans le fichier .env.")
-        client = genai.Client(api_key=key)
+        retry = types.HttpRetryOptions(attempts=4, initial_delay=2)
+        client = genai.Client(api_key=key,
+                              http_options=types.HttpOptions(retry_options=retry))
     prompt = json.dumps(facts, ensure_ascii=False)
     for _ in range(attempts):
         response = client.models.generate_content(
