@@ -2,18 +2,12 @@ import pandas as pd
 import streamlit as st
 from streamlit_folium import st_folium
 
-from core.scoring import score_segments
+from state import require_import
 from ui.map import COLORS, build_map
 
 st.title("Résultats")
 
-segments = st.session_state.get("segments")
-if segments is None:
-    st.info("Importez d’abord un fichier CSV.")
-    st.page_link("views/accueil.py", label="Aller à l’accueil")
-    st.stop()
-
-results = score_segments(segments)
+results = require_import()
 
 total, good = len(results), (results["etoiles"] >= 3).sum()
 left, middle, right = st.columns(3)
