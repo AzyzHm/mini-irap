@@ -1,23 +1,19 @@
+import pandas as pd
 import streamlit as st
 
-from core.countermeasures import build_plan, summarize
-from core.scoring import score_segments
+from core.countermeasures import PLAN_COLUMNS, summarize
+from state import require_import
 
 st.title("Travaux proposés")
 
-segments = st.session_state.get("segments")
-if segments is None:
-    st.info("Importez d’abord un fichier CSV.")
-    st.page_link("views/accueil.py", label="Aller à l’accueil")
-    st.stop()
-
-results = score_segments(segments)
+require_import()
+works = pd.DataFrame(st.session_state["import"]["works"],
+                     columns=PLAN_COLUMNS).astype({"cout": "float"})
 
 only_bad = st.radio("Tronçons à traiter", ["1 et 2 étoiles", "Tous"], horizontal=True) != "Tous"
-if only_bad:
-    results = results[results["etoiles"] < 3]
 
-plan = build_plan(results)
+plan = works[works["etoiles"] < 3] if only_bad else works
+
 if plan.empty:
     st.success("Aucune contre-mesure à proposer pour cette sélection.")
     st.stop()
