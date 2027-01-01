@@ -3,15 +3,7 @@ import html
 
 import folium
 
-# stars: (colour, meaning)
-COLORS = {
-    1: ("#000000", "Risque élevé"),
-    2: ("#d7191c", "Risque moyen à élevé"),
-    3: ("#f28c28", "Risque moyen"),
-    4: ("#f2d200", "Risque faible à moyen"),
-    5: ("#1a9641", "Risque faible"),
-}
-
+from core.colors import COLORS
 
 def _safe(text):
     """Route names and values come from the file: never let them act as code."""

@@ -1,30 +1,32 @@
 import pandas as pd
 import streamlit as st
 
+import api_client as api
 from core.schema import CATEGORIES, COLUMNS, UNKNOWN
-from core.scoring import score_segments
-from core.validation import validate_csv
+from state import date_label, open_import, open_import_by_id, results_frame
 from ui.road import road_html
 
-MAX_SHOWN = 200
 state = st.session_state
 state.setdefault("uploader_id", 0)
 
 
 def read_upload(key):
     """Runs before the page is redrawn, so the sidebar unlocks at once."""
-    state.pop("segments", None)
-    state.pop("import_result", None)
-    if state[key] is not None:
-        result = validate_csv(state[key].getvalue())
-        state["import_result"] = result
-        if not result.errors:
-            state["segments"] = result.data
+    state.pop("import", None)
+    state.pop("import_error", None)
+    file = state[key]
+    if file is None:
+        return
+    try:
+        open_import(api.post("/imports", files={"file": (file.name, file.getvalue(), "text/csv")}))
+    except api.ApiError as error:
+        state["import_error"] = (error.message, error.detail)
 
 
 def remove_file():
-    state.pop("segments", None)
-    state.pop("import_result", None)
+    state.pop("import", None)
+    state.pop("report", None)
+    state.pop("import_error", None)
     state["uploader_id"] += 1  # a new key empties the uploader
 
 
@@ -32,12 +34,11 @@ st.title("La sécurité de vos routes, tous les 100 mètres")
 st.write("Importez les données de vos tronçons : Mini iRAP les note de 1 à 5 étoiles, "
          "propose des travaux et prépare le rapport.")
 
-segments = state.get("segments")
-result = state.get("import_result")
-stars = None if segments is None else score_segments(segments)["etoiles"].tolist()
-st.html(road_html(stars))
+current = state.get("import")
+results = None if current is None else results_frame()
+st.html(road_html(None if results is None else results["etoiles"].tolist()))
 
-if segments is None:
+if current is None:
     main, aside = st.columns([2, 1], gap="large")
     with main:
         key = f"csv_{state['uploader_id']}"
@@ -51,22 +52,34 @@ if segments is None:
         with st.expander("Valeurs acceptées"):
             for column, values in CATEGORIES.items():
                 st.markdown(f"`{column}` : {', '.join((*values, UNKNOWN))}")
-    if result and result.errors:
-        st.error(f"Fichier refusé : {len(result.errors)} erreur(s). "
+
+    message, detail = state.get("import_error", (None, None))
+    if isinstance(detail, dict):  # rejected CSV: one row per error
+        st.error(f"Fichier refusé : {detail['total']} erreur(s). "
                  "Corrigez le fichier puis importez-le de nouveau.")
-        st.dataframe(pd.DataFrame(
-            [{"Ligne": e.line, "Colonne": e.column, "Problème": e.message}
-             for e in result.errors[:MAX_SHOWN]]), hide_index=True)
+        st.dataframe(pd.DataFrame(detail["errors"]).rename(
+            columns={"line": "Ligne", "column": "Colonne", "message": "Problème"}),
+            hide_index=True)
+    elif message:
+        st.error(message)
+
+    previous = api.get("/imports")
+    if previous:
+        st.subheader("Reprendre un import")
+        choice = st.selectbox(
+            "Fichiers déjà importés", previous,
+            format_func=lambda row: f"{row['filename']}, {date_label(row['created_at'])}")
+        st.button("Ouvrir", on_click=open_import_by_id, args=(choice["id"],))
 else:
-    st.success(f"{len(segments)} tronçons chargés sur {segments['route'].nunique()} routes.")
-    if result and result.ignored_columns:
-        st.warning("Colonnes ignorées : " + ", ".join(result.ignored_columns))
+    st.success(f"{len(results)} tronçons chargés sur {results['route'].nunique()} routes.")
+    if current.get("ignored_columns"):
+        st.warning("Colonnes ignorées : " + ", ".join(current["ignored_columns"]))
     with st.container(horizontal=True):
         if st.button("Voir les résultats", type="primary"):
             st.switch_page("views/resultats.py")
         st.button("Changer de fichier", on_click=remove_file)
     with st.expander("Aperçu des données"):
-        st.dataframe(segments, hide_index=True)
+        st.dataframe(results[list(COLUMNS)], hide_index=True)
 
 st.caption("Prototype étudiant, ce n’est pas une classification iRAP officielle. "
            "Les résultats sont à valider par un auditeur.")
