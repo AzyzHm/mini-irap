@@ -18,7 +18,7 @@ from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.platypus import Image, Paragraph, SimpleDocTemplate, Spacer, Table, TableStyle
 
-from ui.map import COLORS
+from core.colors import COLORS
 
 # DejaVu ships with matplotlib and covers French characters
 FONTS = Path(matplotlib.get_data_path()) / "fonts" / "ttf"
