@@ -104,6 +104,9 @@ def post(path, **kwargs):
 def patch(path, **kwargs):
     return request("PATCH", path, **kwargs).json()
 
+def delete(path):
+    request("DELETE", path)
+
 
 def login(email, password):
     _store(_send("POST", "/auth/login", headers=_visitor_headers(),

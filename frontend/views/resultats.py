@@ -41,4 +41,8 @@ st.dataframe(
         "problemes": "Problèmes", "problemes_pietons": "Piétons",
     },
 )
+if st.session_state["import"]["user_id"] != st.session_state["user"]["id"]:
+    st.info("Ce fichier appartient à un autre utilisateur : "
+            "ses rapports sont dans Administration.")
+    st.stop()
 st.caption("Estimation inspirée de la méthode iRAP, à valider par un auditeur.")

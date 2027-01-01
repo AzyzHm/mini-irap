@@ -35,8 +35,14 @@ else:
         st.Page("views/travaux.py", title="Travaux"),
         st.Page("views/rapport.py", title="Rapport"),
     ]
-    # the built-in menu cannot grey out a page, so the links are drawn by hand
-    page = st.navigation([home, *data_pages, history], position="hidden")
+    
+    pages = [home, *data_pages, history]
+    admin = None
+    if user["role"] == "admin":
+        admin = st.Page("views/admin.py", title="Administration")
+        pages.append(admin)
+    page = st.navigation(pages, position="hidden")
+    st.session_state["user"] = user
 
     loaded = "import" in st.session_state
     with st.sidebar:
@@ -46,6 +52,8 @@ else:
         if not loaded:
             st.caption("Importez un fichier CSV pour ouvrir les autres pages.")
         st.page_link(history, label="Historique")
+        if admin:
+            st.page_link(admin, label="Administration")
         st.divider()
         st.caption(f"Connecté : {user['full_name']}")
         st.button("Se déconnecter", on_click=api.logout)
