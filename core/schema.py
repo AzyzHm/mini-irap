@@ -33,3 +33,6 @@ OPTIONAL = {"v85"}
 COLUMNS = ("segment_id route pk_debut lat1 lon1 lat2 lon2 obstacle_distance obstacle_type "
            "glissiere accotement separation marquage intersection courbe milieu trottoir "
            "passage_pieton pietons limite v85").split()
+
+# Gemini comment fields and their titles, on screen and in the exported files
+REPORT_SECTIONS = {"resume": "Résumé", "analyse": "Analyse", "recommandations": "Recommandations"}

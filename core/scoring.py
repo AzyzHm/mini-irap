@@ -4,6 +4,8 @@ from pathlib import Path
 
 import pandas as pd
 
+from core.schema import COLUMNS
+
 CONFIG_PATH = Path(__file__).parent.parent / "config" / "scoring.toml"
 
 # columns that count for data completeness
@@ -29,17 +31,49 @@ def load_config(path=CONFIG_PATH):
         return tomllib.load(file)
 
 
+FIXED_OBSTACLES = ("fosse", "ouvrage")  # cannot be removed, only protected
+
+
+def roadside_problem(segment):
+    """"extremite", "obstacle" or None. A dangerous guardrail end comes first."""
+    if segment["glissiere"] == "extremite_dangereuse":
+        return "extremite"
+    if segment["glissiere"] == "absente" and segment["obstacle_distance"] == "moins_5m":
+        return "obstacle"
+    return None
+
+
+def pedestrian_problems(segment):
+    """{code: label}, only where pedestrians are present."""
+    found = {}
+    if segment["pietons"] == "oui":
+        if segment["trottoir"] == "absent":
+            found["trottoir_absent"] = "Trottoir absent"
+        elif segment["trottoir"] == "encombre":
+            found["trottoir_encombre"] = "Trottoir encombré"
+        if segment["passage_pieton"] == "non":
+            found["passage_absent"] = "Pas de passage piéton"
+    return found
+
+
+def to_results_frame(records):
+    """Stored segments back to a table, columns in the CSV order."""
+    frame = pd.DataFrame(records)
+    return frame[[*COLUMNS, *(c for c in frame.columns if c not in COLUMNS)]]
+
+
 def score_segment(segment, config):
     points = config["penalties"]
     total, problems = 0, []
 
     # Guardrail or obstacle: only the first match counts
-    if segment["glissiere"] == "extremite_dangereuse":
+    roadside = roadside_problem(segment)
+    if roadside == "extremite":
         total += points["glissiere_extremite_dangereuse"]
         problems.append("Extrémité de glissière dangereuse")
-    elif segment["glissiere"] == "absente" and segment["obstacle_distance"] == "moins_5m":
+    elif roadside == "obstacle":
         total += points["obstacle_proche_sans_glissiere"]
-        if segment["obstacle_type"] in ("fosse", "ouvrage"):
+        if segment["obstacle_type"] in FIXED_OBSTACLES:
             total += points["bonus_fosse_ou_ouvrage"]
         problems.append(f"Obstacle à moins de 5 m sans glissière ({segment['obstacle_type']})")
 
@@ -75,13 +109,6 @@ def score_segment(segment, config):
         stars = cap["max_stars"]
 
     # Pedestrian problems are listed but do not change the score
-    pedestrians = []
-    if segment["pietons"] == "oui":
-        if segment["trottoir"] in ("absent", "encombre"):
-            pedestrians.append(f"Trottoir {'absent' if segment['trottoir'] == 'absent' else 'encombré'}")
-        if segment["passage_pieton"] == "non":
-            pedestrians.append("Pas de passage piéton")
-
     known = sum(segment[column] != "inconnu" for column in SCORED)
     return {
         "vitesse": speed,
@@ -90,7 +117,7 @@ def score_segment(segment, config):
         "plafonne": capped,
         "completude": round(100 * known / len(SCORED)),
         "problemes": " ; ".join(problems),
-        "problemes_pietons": " ; ".join(pedestrians),
+        "problemes_pietons": " ; ".join(pedestrian_problems(segment).values()),
     }
 
 

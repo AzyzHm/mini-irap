@@ -4,9 +4,13 @@ from pathlib import Path
 
 import pandas as pd
 
+from core.scoring import FIXED_OBSTACLES, pedestrian_problems, roadside_problem
+
 CONFIG_PATH = Path(__file__).parent.parent / "config" / "countermeasures.toml"
 PLAN_COLUMNS = ["segment_id", "route", "pk_debut", "etoiles", "mesure", "quantite", "unite", "cout"]
 UNITS = {"km": "km", "lane_km": "voie.km", "side_km": "km (un côté)", "unit": "unité"}
+PEDESTRIAN_MEASURES = {"trottoir_absent": "trottoir", "trottoir_encombre": "degager_trottoir",
+                       "passage_absent": "passage_pieton"}
 
 
 def load_measures(path=CONFIG_PATH):
@@ -17,11 +21,11 @@ def load_measures(path=CONFIG_PATH):
 def choose_measures(segment):
     """Keys of the measures that answer the problems of one scored segment."""
     chosen = []
-    if segment["glissiere"] == "extremite_dangereuse":
+    roadside = roadside_problem(segment)
+    if roadside == "extremite":
         chosen.append("traiter_extremite")
-    elif segment["glissiere"] == "absente" and segment["obstacle_distance"] == "moins_5m":
-        # ditches and structures cannot be removed: protect them
-        fixed = segment["obstacle_type"] in ("fosse", "ouvrage")
+    elif roadside == "obstacle":
+        fixed = segment["obstacle_type"] in FIXED_OBSTACLES
         chosen.append("glissiere" if fixed else "supprimer_obstacle")
     if segment["separation"] == "aucune":
         chosen.append("double_ligne")
@@ -35,14 +39,14 @@ def choose_measures(segment):
         chosen.append(f"tourne_gauche_{segment['intersection']}")
     if segment["courbe"] == "oui":
         chosen.append("virage")
-    if segment["pietons"] == "oui":
-        if segment["trottoir"] == "absent":
-            chosen.append("trottoir")
-        elif segment["trottoir"] == "encombre":
-            chosen.append("degager_trottoir")
-        if segment["passage_pieton"] == "non":
-            chosen.append("passage_pieton")
+    pedestrians = pedestrian_problems(segment)
+    chosen += [measure for problem, measure in PEDESTRIAN_MEASURES.items() if problem in pedestrians]
     return chosen
+
+
+def to_plan_frame(records):
+    """Stored works back to a table, unpriced rows as empty numbers."""
+    return pd.DataFrame(records, columns=PLAN_COLUMNS).astype({"cout": "float"})
 
 
 def build_plan(results, config=None):
@@ -68,7 +72,7 @@ def build_plan(results, config=None):
                 "unite": UNITS[measure["per"]],
                 "cout": None if price is None else round(price * quantity, 2),
             })
-    return pd.DataFrame(rows, columns=PLAN_COLUMNS).astype({"cout": "float"})
+    return to_plan_frame(rows)
 
 
 def summarize(plan):
