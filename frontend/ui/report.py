@@ -2,8 +2,8 @@
 import streamlit as st
 
 import api_client as api
+from core.schema import REPORT_SECTIONS
 
-SECTIONS = (("resume", "Résumé"), ("analyse", "Analyse"), ("recommandations", "Recommandations"))
 MIMES = {
     "pdf": ("PDF", "application/pdf"),
     "docx": ("Word", "application/vnd.openxmlformats-officedocument.wordprocessingml.document"),
@@ -15,7 +15,7 @@ def show_report(report):
     if not text:
         st.info("Sans commentaires, le rapport contient seulement les tableaux et la carte.")
         return
-    for field, title in SECTIONS:
+    for field, title in REPORT_SECTIONS.items():
         st.subheader(title)
         # st.text: the model output is never read as Markdown or HTML
         st.text(text[field], width="stretch")

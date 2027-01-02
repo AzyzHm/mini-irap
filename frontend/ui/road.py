@@ -1,5 +1,5 @@
 """The road band of the home page: one slice per 100 m segment."""
-from ui.map import COLORS
+from core.colors import COLORS
 
 STYLE = """
 <style>
