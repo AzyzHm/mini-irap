@@ -5,11 +5,14 @@ from uuid import UUID
 from fastapi import APIRouter, Depends, HTTPException, Response
 from pydantic import BaseModel
 
-from backend.analysis import plan_frame, readable_import, readable_report, results_frame
+from backend.analysis import readable_import, readable_report
 from backend.db import get_db
 from backend.deps import current_user
-from core.export import build_blocks, to_docx, to_pdf
-from core.report import DEFAULT_MODEL, build_facts, write_text
+from core.countermeasures import to_plan_frame
+from core.export import build_pages, to_docx, to_pdf
+from core.insights import build_facts
+from core.report import DEFAULT_MODEL, write_text
+from core.scoring import to_results_frame
 
 router = APIRouter(tags=["reports"])
 
@@ -43,8 +46,9 @@ def create_report(import_id: UUID, body: ReportIn, user=Depends(current_user)):
     source = readable_import(import_id, user)
     if source["user_id"] != user["id"]:
         raise HTTPException(403, "Seul le propriétaire peut créer un rapport.")
-    plan = plan_frame(source)
-    facts = build_facts(results_frame(source), plan[plan["etoiles"] < 3])
+    plan = to_plan_frame(source["works"])
+    facts = build_facts(to_results_frame(source["segments"]), plan[plan["etoiles"] < 3],
+                        scoring=source["config"]["scoring"])
     text = _gemini_text(facts) if body.with_text else {}
     model = os.getenv("GEMINI_MODEL", DEFAULT_MODEL) if body.with_text else "sans IA"
     return get_db().table("reports").insert({
@@ -81,6 +85,6 @@ def download_report(report_id: UUID, extension: str, user=Depends(current_user))
         raise HTTPException(404, "Format inconnu : pdf ou docx.")
     report, source = readable_report(report_id, user)
     build, media_type = FORMATS[extension]
-    blocks = build_blocks(report["facts"], report["content"], results_frame(source))
-    return Response(build(blocks), media_type=media_type, headers={
+    pages = build_pages(report["facts"], report["content"], to_results_frame(source["segments"]))
+    return Response(build(pages), media_type=media_type, headers={
         "Content-Disposition": f'attachment; filename="rapport.{extension}"'})
