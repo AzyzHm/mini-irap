@@ -1,24 +1,14 @@
-"""Turns core/ results into stored JSON and back, and checks who can read what."""
+"""Turns core/ results into stored JSON, and checks who can read what."""
 import json
 
-import pandas as pd
 from fastapi import HTTPException
 
 from backend.db import get_db
-from core.countermeasures import PLAN_COLUMNS
 
 
 def to_records(frame):
     """JSON-safe rows: empty values become null."""
     return json.loads(frame.to_json(orient="records"))
-
-
-def results_frame(row):
-    return pd.DataFrame(row["segments"])
-
-
-def plan_frame(row):
-    return pd.DataFrame(row["works"], columns=PLAN_COLUMNS).astype({"cout": "float"})
 
 
 def _one(table, row_id):

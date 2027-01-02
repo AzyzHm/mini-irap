@@ -4,15 +4,17 @@ segment_km = 0.1
 lanes = 2   # markings are priced per lane-km
 sides = 1   # the CSV does not say left or right: one side is counted
 
+# effect = attributes after the works, used by the before/after simulation (our assumption,
+# to be approved). Numbers are upper limits. No effect = the rating does not change.
 # per = "km", "lane_km", "side_km" or "unit". No price = not in Table 4.
 [measures]
-traiter_extremite = { label = "Reprendre l’extrémité de glissière", per = "unit" }
-glissiere = { label = "Dispositif de retenue", id = 45, per = "side_km", price = 110000 }
-supprimer_obstacle = { label = "Supprimer les obstacles latéraux", id = 41, per = "side_km", price = 10000 }
-double_ligne = { label = "Double ligne centrale", id = 190, per = "km", price = 3570 }
-gestion_vitesse = { label = "Révision et gestion de la vitesse", id = 56, per = "km" }
-accotement = { label = "Revêtir l’accotement (moins de 1 m)", id = 47, per = "side_km", price = 60000 }
-marquage = { label = "Améliorer le marquage au sol", id = 1, per = "lane_km", price = 3570 }
+traiter_extremite = { label = "Reprendre l’extrémité de glissière", per = "unit", effect = { glissiere = "correcte" } }
+glissiere = { label = "Dispositif de retenue", id = 45, per = "side_km", price = 110000, effect = { glissiere = "correcte" } }
+supprimer_obstacle = { label = "Supprimer les obstacles latéraux", id = 41, per = "side_km", price = 10000, effect = { obstacle_distance = "5m_ou_plus" } }
+double_ligne = { label = "Double ligne centrale", id = 190, per = "km", price = 3570, effect = { separation = "marquage" } }
+gestion_vitesse = { label = "Révision et gestion de la vitesse", id = 56, per = "km", effect = { limite = 70, v85 = 70 } }
+accotement = { label = "Revêtir l’accotement (moins de 1 m)", id = 47, per = "side_km", price = 60000, effect = { accotement = "revetu" } }
+marquage = { label = "Améliorer le marquage au sol", id = 1, per = "lane_km", price = 3570, effect = { marquage = "visible" } }
 tourne_gauche_t = { label = "Voie de tourne à gauche avec refuge (3 branches)", id = 11, per = "unit", price = 30000 }
 tourne_gauche_x = { label = "Voie de tourne à gauche avec refuge (4 branches)", id = 12, per = "unit", price = 60000 }
 virage = { label = "Améliorer la signalisation du virage", id = 8, per = "km", price = 40000 }
