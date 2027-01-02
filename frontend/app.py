@@ -30,13 +30,14 @@ if user is None:
 else:
     home = st.Page("views/accueil.py", title="Accueil", default=True)
     history = st.Page("views/historique.py", title="Historique")
+    validation = st.Page("views/validation.py", title="Validation")
     data_pages = [
         st.Page("views/resultats.py", title="Résultats"),
         st.Page("views/travaux.py", title="Travaux"),
         st.Page("views/rapport.py", title="Rapport"),
     ]
     
-    pages = [home, *data_pages, history]
+    pages = [home, *data_pages, history, validation]
     admin = None
     if user["role"] == "admin":
         admin = st.Page("views/admin.py", title="Administration")
@@ -52,6 +53,7 @@ else:
         if not loaded:
             st.caption("Importez un fichier CSV pour ouvrir les autres pages.")
         st.page_link(history, label="Historique")
+        st.page_link(validation, label="Validation")
         if admin:
             st.page_link(admin, label="Administration")
         st.divider()
