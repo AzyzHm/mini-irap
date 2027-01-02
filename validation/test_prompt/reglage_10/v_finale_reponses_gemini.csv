@@ -1,0 +1,11 @@
+﻿segment_id;photo;obstacle_distance;obstacle_type;glissiere;accotement;separation;marquage;intersection;courbe;milieu;trottoir;passage_pieton;pietons
+1;1122575904928463;moins_5m;arbre;absente;absent;inconnu;inconnu;inconnu;inconnu;urbain;present;non;non
+2;605514633742270;moins_5m;arbre;absente;absent;inconnu;absent;inconnu;non;urbain;present;non;non
+3;1396670124018451;moins_5m;arbre;absente;absent;tpc_ou_barriere;absent;aucune;non;urbain;encombre;non;oui
+4;457642372191533;moins_5m;arbre;absente;absent;tpc_ou_barriere;absent;aucune;non;urbain;present;non;oui
+5;285104253240849;moins_5m;arbre;absente;absent;tpc_ou_barriere;efface;inconnu;non;urbain;present;non;non
+6;2753817501596060;moins_5m;arbre;absente;absent;tpc_ou_barriere;visible;inconnu;non;urbain;present;non;non
+7;796140491011304;moins_5m;arbre;absente;absent;tpc_ou_barriere;absent;aucune;non;urbain;present;non;non
+8;1650901108430150;moins_5m;arbre;absente;absent;tpc_ou_barriere;absent;aucune;non;urbain;present;non;non
+9;1133011270551194;moins_5m;arbre;absente;absent;tpc_ou_barriere;efface;aucune;non;urbain;present;non;non
+10;515024926160036;moins_5m;arbre;absente;absent;tpc_ou_barriere;efface;aucune;non;urbain;present;non;non

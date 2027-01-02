@@ -1,0 +1,22 @@
+Analyse cette photo de route. Réponds uniquement en JSON, avec exactement ces clés et ces valeurs :
+obstacle_distance: moins_5m | 5m_ou_plus | aucun | inconnu
+obstacle_type: arbre | poteau | fosse | ouvrage | autre | aucun | inconnu
+glissiere: absente | correcte | extremite_dangereuse | inconnu
+accotement: revetu | non_revetu | absent | inconnu
+separation: tpc_ou_barriere | marquage | aucune | inconnu
+marquage: visible | efface | absent | inconnu
+intersection: aucune | t | x | giratoire | inconnu
+courbe: oui | non | inconnu
+milieu: urbain | rural | inconnu
+trottoir: present | encombre | absent | inconnu
+passage_pieton: oui | non | inconnu
+pietons: oui | non | inconnu
+Règles générales : ne devine pas, écris inconnu si ce n'est pas visible. Pour chaque attribut, garde le pire cas visible. Si obstacle_distance vaut aucun, obstacle_type vaut aucun.
+Règles précises :
+- Obstacles : regarde les arbres et poteaux du trottoir et du terre-plein, près et loin, et mesure la distance depuis le bord de la chaussée. Si un arbre et un poteau sont tous deux à moins de 5 m, écris arbre. Les véhicules et objets mobiles ne comptent pas.
+- accotement : si la chaussée s'arrête à une bordure, écris absent. Un trottoir n'est pas un accotement.
+- separation : regarde à gauche. Un terre-plein, une bordure ou une barrière entre les deux sens = tpc_ou_barriere. Si le côté gauche est caché, écris inconnu.
+- marquage : s'il reste des traces de peinture, même pâles, écris efface. Écris absent seulement sans aucune trace. Si la chaussée est cachée, écris inconnu.
+- intersection : si un feu ou un panneau annonce un carrefour dont la forme n'est pas visible, écris inconnu.
+- courbe : écris oui si la route tourne visiblement, non si elle est droite, inconnu si la suite de la route est cachée.
+- pietons : cherche des personnes partout, même très petites, au loin, sur le terre-plein ou près des voitures.
