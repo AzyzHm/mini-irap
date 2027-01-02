@@ -2,8 +2,9 @@ import pandas as pd
 import streamlit as st
 from streamlit_folium import st_folium
 
+from core.colors import COLORS
 from state import require_import
-from ui.map import COLORS, build_map
+from ui.map import build_map
 
 st.title("Résultats")
 

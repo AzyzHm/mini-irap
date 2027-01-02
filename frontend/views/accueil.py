@@ -3,7 +3,8 @@ import streamlit as st
 
 import api_client as api
 from core.schema import CATEGORIES, COLUMNS, UNKNOWN
-from state import date_label, open_import, open_import_by_id, results_frame
+from core.scoring import to_results_frame
+from state import date_label, open_import, open_import_by_id
 from ui.road import road_html
 
 state = st.session_state
@@ -35,7 +36,7 @@ st.write("Importez les données de vos tronçons : Mini iRAP les note de 1 à 5 
          "propose des travaux et prépare le rapport.")
 
 current = state.get("import")
-results = None if current is None else results_frame()
+results = None if current is None else to_results_frame(current["segments"])
 st.html(road_html(None if results is None else results["etoiles"].tolist()))
 
 if current is None:

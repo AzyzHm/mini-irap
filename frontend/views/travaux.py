@@ -1,14 +1,12 @@
-import pandas as pd
 import streamlit as st
 
-from core.countermeasures import PLAN_COLUMNS, summarize
+from core.countermeasures import summarize, to_plan_frame
 from state import require_import
 
 st.title("Travaux proposés")
 
 require_import()
-works = pd.DataFrame(st.session_state["import"]["works"],
-                     columns=PLAN_COLUMNS).astype({"cout": "float"})
+works = to_plan_frame(st.session_state["import"]["works"])
 
 only_bad = st.radio("Tronçons à traiter", ["1 et 2 étoiles", "Tous"], horizontal=True) != "Tous"
 
